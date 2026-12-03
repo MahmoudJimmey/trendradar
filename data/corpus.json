@@ -51,6 +51,11 @@
       "date": "2026-11-26",
       "weight": 4,
       "sources": 1
+    },
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
     }
   ],
   "الاهلي": [
@@ -124,6 +129,11 @@
     {
       "date": "2026-11-30",
       "weight": 4,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-03",
+      "weight": 6,
       "sources": 1
     }
   ],
@@ -220,11 +230,6 @@
     }
   ],
   "موعد": [
-    {
-      "date": "2026-11-02",
-      "weight": 8,
-      "sources": 1
-    },
     {
       "date": "2026-11-05",
       "weight": 7,
@@ -516,11 +521,6 @@
   ],
   "المصريه": [
     {
-      "date": "2026-11-02",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-06",
       "weight": 4,
       "sources": 1
@@ -712,26 +712,7 @@
       "sources": 1
     }
   ],
-  "البورصه": [
-    {
-      "date": "2026-11-02",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
-  "البورصه المصريه": [
-    {
-      "date": "2026-11-02",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
   "موعد صلاه": [
-    {
-      "date": "2026-11-02",
-      "weight": 8,
-      "sources": 1
-    },
     {
       "date": "2026-11-26",
       "weight": 8,
@@ -739,11 +720,6 @@
     }
   ],
   "صلاه": [
-    {
-      "date": "2026-11-02",
-      "weight": 8,
-      "sources": 1
-    },
     {
       "date": "2026-11-26",
       "weight": 8,
@@ -794,13 +770,6 @@
     {
       "date": "2026-11-03",
       "weight": 6,
-      "sources": 1
-    }
-  ],
-  "شريف": [
-    {
-      "date": "2026-11-02",
-      "weight": 4,
       "sources": 1
     }
   ],
@@ -981,11 +950,6 @@
   ],
   "اصاله": [
     {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-07",
       "weight": 4,
       "sources": 1
@@ -993,22 +957,12 @@
   ],
   "صلاه العصر": [
     {
-      "date": "2026-11-02",
-      "weight": 8,
-      "sources": 1
-    },
-    {
       "date": "2026-11-26",
       "weight": 8,
       "sources": 1
     }
   ],
   "العصر": [
-    {
-      "date": "2026-11-02",
-      "weight": 8,
-      "sources": 1
-    },
     {
       "date": "2026-11-05",
       "weight": 7,
@@ -1022,11 +976,6 @@
   ],
   "gta": [
     {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-08",
       "weight": 5,
       "sources": 1
@@ -1037,68 +986,7 @@
       "sources": 1
     }
   ],
-  "شريف مدكور": [
-    {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "مدكور": [
-    {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "اسماعيل": [
-    {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "اسماعيل الصيباري": [
-    {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "الصيباري": [
-    {
-      "date": "2026-11-02",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "airplane": [
-    {
-      "date": "2026-11-02",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "airplane crash": [
-    {
-      "date": "2026-11-02",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "crash": [
-    {
-      "date": "2026-11-02",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
   "نوفمبر": [
-    {
-      "date": "2026-11-02",
-      "weight": 7,
-      "sources": 1
-    },
     {
       "date": "2026-11-04",
       "weight": 5,
@@ -1115,19 +1003,7 @@
       "sources": 1
     }
   ],
-  "حافز": [
-    {
-      "date": "2026-11-02",
-      "weight": 6,
-      "sources": 1
-    }
-  ],
   "سرطان": [
-    {
-      "date": "2026-11-02",
-      "weight": 5,
-      "sources": 1
-    },
     {
       "date": "2026-11-16",
       "weight": 7,
@@ -4875,12 +4751,22 @@
       "date": "2026-11-22",
       "weight": 9,
       "sources": 1
+    },
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
     }
   ],
   "barcelona vs": [
     {
       "date": "2026-11-22",
       "weight": 9,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-03",
+      "weight": 8,
       "sources": 1
     }
   ],
@@ -6770,6 +6656,342 @@
     {
       "date": "2026-12-02",
       "weight": 7,
+      "sources": 1
+    }
+  ],
+  "نتيجه": [
+    {
+      "date": "2026-12-03",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "نتيجه كليه": [
+    {
+      "date": "2026-12-03",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "كليه": [
+    {
+      "date": "2026-12-03",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "كليه الشرطه": [
+    {
+      "date": "2026-12-03",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "الشرطه": [
+    {
+      "date": "2026-12-03",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "الفجر": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "الفجر اليوم": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "مهرجان": [
+    {
+      "date": "2026-12-03",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "مشاهده": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "مشاهده مسلسل": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "مسلسل": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "مسلسل عنبر": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "عنبر": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "عنبر الموت": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "الموت": [
+    {
+      "date": "2026-12-03",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "fc barcelona": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "vs atlético": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "atlético": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "atlético madrid": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "madrid": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "madrid standings": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "standings": [
+    {
+      "date": "2026-12-03",
+      "weight": 30,
+      "sources": 1
+    }
+  ],
+  "brentford": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "brentford vs": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "vs arsenal": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "arsenal": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "arsenal standings": [
+    {
+      "date": "2026-12-03",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "newcastle": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "newcastle united": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "united": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "united vs": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "vs manchester": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "manchester": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "manchester united": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "united standings": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "محمد فضل": [
+    {
+      "date": "2026-12-03",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "فضل": [
+    {
+      "date": "2026-12-03",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "chelsea": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "chelsea vs": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "vs crystal": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "crystal": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "crystal palace": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "palace": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "palace standings": [
+    {
+      "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "como": [
+    {
+      "date": "2026-12-03",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "como vs": [
+    {
+      "date": "2026-12-03",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "vs cremonese": [
+    {
+      "date": "2026-12-03",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "cremonese": [
+    {
+      "date": "2026-12-03",
+      "weight": 6,
       "sources": 1
     }
   ]
