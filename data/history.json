@@ -192,6 +192,12 @@
         "rank": null,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": null,
+        "views": null,
+        "posts": null
       }
     ],
     "fmt:منتخب انغولا": [
@@ -354,7 +360,7 @@
     ],
     "fmt:الاتحاد الافريقي": [
       {
-        "date": "2026-10-05",
+        "date": "2026-12-05",
         "rank": null,
         "views": null,
         "posts": null
@@ -771,6 +777,30 @@
     "fmt:مشاهده مسلسل": [
       {
         "date": "2026-12-03",
+        "rank": null,
+        "views": null,
+        "posts": null
+      }
+    ],
+    "fmt:vs liverpool": [
+      {
+        "date": "2026-12-05",
+        "rank": null,
+        "views": null,
+        "posts": null
+      }
+    ],
+    "fmt:جوايز الاتحاد": [
+      {
+        "date": "2026-12-05",
+        "rank": null,
+        "views": null,
+        "posts": null
+      }
+    ],
+    "fmt:محمد رمضان": [
+      {
+        "date": "2026-12-05",
         "rank": null,
         "views": null,
         "posts": null
@@ -4407,6 +4437,12 @@
         "rank": 10,
         "views": 500,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 6,
+        "views": 1000,
+        "posts": null
       }
     ],
     "gtrend:عزة بهاء": [
@@ -5043,6 +5079,12 @@
         "rank": 5,
         "views": 2000,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 4,
+        "views": 500,
+        "posts": null
       }
     ],
     "gtrend:شاروخان": [
@@ -5287,6 +5329,12 @@
       {
         "date": "2026-11-07",
         "rank": 1,
+        "views": 100,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 5,
         "views": 100,
         "posts": null
       }
@@ -7160,18 +7208,68 @@
         "views": 200,
         "posts": null
       }
+    ],
+    "gtrend:آميد سبورتيف ضد ألانيا سبور": [
+      {
+        "date": "2026-12-05",
+        "rank": 1,
+        "views": 200,
+        "posts": null
+      }
+    ],
+    "gtrend:نادي غزل المحلة": [
+      {
+        "date": "2026-12-05",
+        "rank": 2,
+        "views": 200,
+        "posts": null
+      }
+    ],
+    "gtrend:اغتيال": [
+      {
+        "date": "2026-12-05",
+        "rank": 3,
+        "views": 500,
+        "posts": null
+      }
+    ],
+    "gtrend:جوائز الاتحاد الافريقي لكرة القدم": [
+      {
+        "date": "2026-12-05",
+        "rank": 7,
+        "views": 10000,
+        "posts": null
+      }
+    ],
+    "gtrend:تشيلسي ضد ليفربول": [
+      {
+        "date": "2026-12-05",
+        "rank": 8,
+        "views": 20000,
+        "posts": null
+      }
+    ],
+    "gtrend:chelsea vs liverpool": [
+      {
+        "date": "2026-12-05",
+        "rank": 9,
+        "views": 10000,
+        "posts": null
+      }
+    ],
+    "gtrend:هالة صدقي": [
+      {
+        "date": "2026-12-05",
+        "rank": 10,
+        "views": 500,
+        "posts": null
+      }
     ]
   },
   "rising": {},
   "videos": {},
   "audioCharts": {
     "apple:6793679161": [
-      {
-        "date": "2026-10-20",
-        "rank": 4,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 3,
@@ -7429,15 +7527,15 @@
         "rank": 4,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 5,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6797577235": [
-      {
-        "date": "2026-10-20",
-        "rank": 10,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 10,
@@ -7695,15 +7793,15 @@
         "rank": 24,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 26,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6797576801": [
-      {
-        "date": "2026-10-20",
-        "rank": 8,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 7,
@@ -7961,15 +8059,15 @@
         "rank": 16,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 16,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6783339191": [
-      {
-        "date": "2026-10-20",
-        "rank": 12,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 15,
@@ -8224,6 +8322,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 20,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 20,
         "views": null,
         "posts": null
@@ -8491,12 +8595,6 @@
     ],
     "apple:6799391413": [
       {
-        "date": "2026-10-20",
-        "rank": 11,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 12,
         "views": null,
@@ -8753,15 +8851,15 @@
         "rank": 13,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 13,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6771043152": [
-      {
-        "date": "2026-10-20",
-        "rank": 17,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 20,
@@ -9019,6 +9117,12 @@
         "rank": 29,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 30,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6796409260": [
@@ -9252,12 +9356,6 @@
       }
     ],
     "apple:6799628008": [
-      {
-        "date": "2026-10-20",
-        "rank": 15,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 16,
@@ -9512,6 +9610,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 21,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 21,
         "views": null,
         "posts": null
@@ -10209,12 +10313,6 @@
     ],
     "apple:6771734686": [
       {
-        "date": "2026-10-20",
-        "rank": 22,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 27,
         "views": null,
@@ -10471,15 +10569,15 @@
         "rank": 32,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 34,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1833232274": [
-      {
-        "date": "2026-10-20",
-        "rank": 14,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 17,
@@ -10737,6 +10835,12 @@
         "rank": 23,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 22,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6797577228": [
@@ -10976,12 +11080,6 @@
       }
     ],
     "apple:6781349378": [
-      {
-        "date": "2026-10-20",
-        "rank": 18,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 21,
@@ -11239,15 +11337,15 @@
         "rank": 19,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 23,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6778083559": [
-      {
-        "date": "2026-10-20",
-        "rank": 26,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 32,
@@ -11503,6 +11601,12 @@
       {
         "date": "2026-12-04",
         "rank": 33,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 38,
         "views": null,
         "posts": null
       }
@@ -11756,12 +11860,6 @@
       }
     ],
     "apple:1834403065": [
-      {
-        "date": "2026-10-20",
-        "rank": 21,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 24,
@@ -12017,6 +12115,12 @@
       {
         "date": "2026-12-04",
         "rank": 14,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 15,
         "views": null,
         "posts": null
       }
@@ -12587,12 +12691,6 @@
     ],
     "apple:1828448343": [
       {
-        "date": "2026-10-20",
-        "rank": 25,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 31,
         "views": null,
@@ -12849,15 +12947,15 @@
         "rank": 28,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 28,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1877135052": [
-      {
-        "date": "2026-10-20",
-        "rank": 29,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 37,
@@ -13113,6 +13211,12 @@
       {
         "date": "2026-12-04",
         "rank": 41,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 45,
         "views": null,
         "posts": null
       }
@@ -13295,12 +13399,6 @@
     ],
     "apple:582048008": [
       {
-        "date": "2026-10-20",
-        "rank": 23,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 28,
         "views": null,
@@ -13557,15 +13655,15 @@
         "rank": 17,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 17,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1867566024": [
-      {
-        "date": "2026-10-20",
-        "rank": 20,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 22,
@@ -13820,6 +13918,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 25,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 25,
         "views": null,
         "posts": null
@@ -14247,12 +14351,6 @@
     ],
     "apple:6795519311": [
       {
-        "date": "2026-10-20",
-        "rank": 3,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 4,
         "views": null,
@@ -14506,6 +14604,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 3,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 3,
         "views": null,
         "posts": null
@@ -14871,12 +14975,6 @@
     ],
     "apple:6792757021": [
       {
-        "date": "2026-10-20",
-        "rank": 13,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 14,
         "views": null,
@@ -15133,15 +15231,15 @@
         "rank": 9,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 8,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1775914889": [
-      {
-        "date": "2026-10-20",
-        "rank": 32,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 39,
@@ -15399,6 +15497,12 @@
         "rank": 36,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 36,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1894301836": [
@@ -15584,12 +15688,6 @@
       }
     ],
     "apple:880940097": [
-      {
-        "date": "2026-10-20",
-        "rank": 34,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 43,
@@ -15847,15 +15945,15 @@
         "rank": 37,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 39,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6792757014": [
-      {
-        "date": "2026-10-20",
-        "rank": 38,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 41,
@@ -16113,15 +16211,15 @@
         "rank": 15,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 12,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6780180026": [
-      {
-        "date": "2026-10-20",
-        "rank": 47,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 48,
@@ -16341,6 +16439,12 @@
       {
         "date": "2026-12-04",
         "rank": 31,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 32,
         "views": null,
         "posts": null
       }
@@ -16619,12 +16723,6 @@
     ],
     "apple:6809517923": [
       {
-        "date": "2026-10-20",
-        "rank": 9,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 9,
         "views": null,
@@ -16881,15 +16979,15 @@
         "rank": 18,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 24,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1825148913": [
-      {
-        "date": "2026-10-20",
-        "rank": 37,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 44,
@@ -17144,6 +17242,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 42,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 42,
         "views": null,
         "posts": null
@@ -17151,12 +17255,6 @@
     ],
     "apple:1775936888": [
       {
-        "date": "2026-10-20",
-        "rank": 45,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-10-21",
         "rank": 50,
         "views": null,
@@ -17401,21 +17499,15 @@
         "rank": 44,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 40,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1824213210": [
-      {
-        "date": "2026-10-19",
-        "rank": 48,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-20",
-        "rank": 49,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-31",
         "rank": 47,
@@ -17433,15 +17525,15 @@
         "rank": 49,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 50,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:534190622": [
-      {
-        "date": "2026-10-20",
-        "rank": 36,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 49,
@@ -17697,6 +17789,12 @@
       {
         "date": "2026-12-04",
         "rank": 47,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 46,
         "views": null,
         "posts": null
       }
@@ -18795,15 +18893,15 @@
         "rank": 43,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 43,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6813445326": [
-      {
-        "date": "2026-10-20",
-        "rank": 6,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 6,
@@ -19061,15 +19159,15 @@
         "rank": 27,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 27,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6811945696": [
-      {
-        "date": "2026-10-20",
-        "rank": 7,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 5,
@@ -19327,15 +19425,15 @@
         "rank": 6,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 6,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1894623298": [
-      {
-        "date": "2026-10-20",
-        "rank": 24,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 29,
@@ -19593,15 +19691,15 @@
         "rank": 30,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 31,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6815268303": [
-      {
-        "date": "2026-10-20",
-        "rank": 2,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-10-21",
         "rank": 2,
@@ -19859,6 +19957,12 @@
         "rank": 10,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 11,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6815736795": [
@@ -19913,6 +20017,12 @@
       {
         "date": "2026-12-04",
         "rank": 11,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 7,
         "views": null,
         "posts": null
       }
@@ -20159,6 +20269,12 @@
       {
         "date": "2026-12-04",
         "rank": 50,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 47,
         "views": null,
         "posts": null
       }
@@ -21105,6 +21221,12 @@
         "rank": 48,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 44,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1763742980": [
@@ -21470,6 +21592,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 2,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 2,
         "views": null,
         "posts": null
@@ -21853,6 +21981,12 @@
       {
         "date": "2026-12-04",
         "rank": 8,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 10,
         "views": null,
         "posts": null
       }
@@ -22581,6 +22715,12 @@
         "rank": 46,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 48,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6825519495": [
@@ -22625,6 +22765,12 @@
       {
         "date": "2026-12-04",
         "rank": 45,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 41,
         "views": null,
         "posts": null
       }
@@ -22747,6 +22893,12 @@
       {
         "date": "2026-12-04",
         "rank": 7,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 9,
         "views": null,
         "posts": null
       }
@@ -22985,6 +23137,12 @@
         "rank": 12,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 14,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6835480526": [
@@ -23075,6 +23233,12 @@
       {
         "date": "2026-12-04",
         "rank": 5,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 4,
         "views": null,
         "posts": null
       }
@@ -23287,6 +23451,12 @@
         "rank": 39,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 49,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6828537514": [
@@ -23365,6 +23535,12 @@
         "rank": 22,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 18,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6833829656": [
@@ -23376,6 +23552,12 @@
       },
       {
         "date": "2026-12-04",
+        "rank": 1,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
         "rank": 1,
         "views": null,
         "posts": null
@@ -23405,6 +23587,12 @@
         "rank": 26,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 19,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:1789324587": [
@@ -23425,12 +23613,24 @@
         "rank": 35,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 29,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6839264769": [
       {
         "date": "2026-12-04",
         "rank": 34,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 33,
         "views": null,
         "posts": null
       }
@@ -23441,12 +23641,24 @@
         "rank": 38,
         "views": null,
         "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 35,
+        "views": null,
+        "posts": null
       }
     ],
     "apple:6839264771": [
       {
         "date": "2026-12-04",
         "rank": 40,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-05",
+        "rank": 37,
         "views": null,
         "posts": null
       }
