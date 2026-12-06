@@ -87,11 +87,6 @@
   ],
   "محمد": [
     {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-06",
       "weight": 4,
       "sources": 1
@@ -241,11 +236,6 @@
   ],
   "موعد": [
     {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-24",
       "weight": 7,
       "sources": 1
@@ -318,11 +308,6 @@
   ],
   "عبد": [
     {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-10",
       "weight": 5,
       "sources": 1
@@ -350,6 +335,11 @@
     {
       "date": "2026-11-30",
       "weight": 9,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 5,
       "sources": 1
     }
   ],
@@ -425,11 +415,6 @@
   ],
   "حسن": [
     {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    },
-    {
       "date": "2026-11-15",
       "weight": 8,
       "sources": 1
@@ -437,22 +422,12 @@
   ],
   "محمد عبد": [
     {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-24",
       "weight": 5,
       "sources": 1
     }
   ],
   "اذان": [
-    {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
     {
       "date": "2026-11-24",
       "weight": 7,
@@ -482,11 +457,6 @@
     }
   ],
   "موعد اذان": [
-    {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
     {
       "date": "2026-11-24",
       "weight": 7,
@@ -800,6 +770,11 @@
       "date": "2026-12-02",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "شهادات": [
@@ -889,11 +864,6 @@
   ],
   "العصر": [
     {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-26",
       "weight": 8,
       "sources": 1
@@ -937,33 +907,7 @@
       "sources": 1
     }
   ],
-  "اذان العصر": [
-    {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
-  "عبد المنصف": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "المنصف": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
   "مضيق": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    },
     {
       "date": "2026-11-28",
       "weight": 4,
@@ -972,22 +916,12 @@
   ],
   "مضيق هرمز": [
     {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-28",
       "weight": 4,
       "sources": 1
     }
   ],
   "هرمز": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    },
     {
       "date": "2026-11-28",
       "weight": 4,
@@ -996,43 +930,12 @@
   ],
   "cup": [
     {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-25",
       "weight": 4,
       "sources": 1
     }
   ],
-  "cristiano": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "cristiano ronaldo": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "ronaldo": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
   "كريستيانو": [
-    {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
     {
       "date": "2026-11-28",
       "weight": 4,
@@ -1041,11 +944,6 @@
   ],
   "كريستيانو رونالدو": [
     {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-28",
       "weight": 4,
       "sources": 1
@@ -1053,95 +951,15 @@
   ],
   "رونالدو": [
     {
-      "date": "2026-11-05",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-28",
       "weight": 4,
       "sources": 1
     }
   ],
-  "اقاله": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "اقاله حسام": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
   "حسام": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    },
     {
       "date": "2026-11-15",
       "weight": 4,
-      "sources": 1
-    }
-  ],
-  "حسام حسن": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "مرام": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "xiaomi": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "xiaomi hyperos": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "hyperos": [
-    {
-      "date": "2026-11-05",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "hossam": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "hossam hassan": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "hassan": [
-    {
-      "date": "2026-11-05",
-      "weight": 5,
       "sources": 1
     }
   ],
@@ -2708,6 +2526,11 @@
       "date": "2026-11-13",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
     }
   ],
   "الله الحوثيون": [
@@ -4138,12 +3961,22 @@
       "date": "2026-11-21",
       "weight": 9,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 6,
+      "sources": 1
     }
   ],
   "فولهام": [
     {
       "date": "2026-11-21",
       "weight": 9,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 6,
       "sources": 1
     }
   ],
@@ -4190,12 +4023,22 @@
       "date": "2026-11-21",
       "weight": 8,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
     }
   ],
   "fulham": [
     {
       "date": "2026-11-21",
       "weight": 8,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 5,
       "sources": 1
     }
   ],
@@ -4940,6 +4783,11 @@
       "date": "2026-11-25",
       "weight": 7,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 6,
+      "sources": 1
     }
   ],
   "المغنيه": [
@@ -5614,12 +5462,22 @@
       "date": "2026-11-29",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "نيوكاسل يونايتد": [
     {
       "date": "2026-11-29",
       "weight": 5,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 7,
       "sources": 1
     }
   ],
@@ -5670,6 +5528,11 @@
       "date": "2026-11-29",
       "weight": 7,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "سندرلاند ضد": [
@@ -5696,6 +5559,11 @@
   "sunderland": [
     {
       "date": "2026-11-29",
+      "weight": 7,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-06",
       "weight": 7,
       "sources": 1
     }
@@ -6167,6 +6035,11 @@
       "date": "2026-12-02",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "ضد ليستر": [
@@ -6553,6 +6426,11 @@
   "newcastle": [
     {
       "date": "2026-12-03",
+      "weight": 7,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-06",
       "weight": 7,
       "sources": 1
     }
@@ -6991,6 +6869,139 @@
     {
       "date": "2026-12-05",
       "weight": 6,
+      "sources": 1
+    }
+  ],
+  "فضه": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "شالكه": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "شالكه ضد": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "ضد دورتموند": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "دورتموند": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "beşiktaş": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "beşiktaş vs": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "vs samsunspor": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "samsunspor": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "everton": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "everton vs": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "ضد سندرلاند": [
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "newcastle vs": [
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "vs sunderland": [
+    {
+      "date": "2026-12-06",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "ايفرتون": [
+    {
+      "date": "2026-12-06",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "ايفرتون ضد": [
+    {
+      "date": "2026-12-06",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "عبد الله": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "الله السعيد": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "السعيد": [
+    {
+      "date": "2026-12-06",
+      "weight": 5,
       "sources": 1
     }
   ]
