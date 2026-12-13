@@ -8,11 +8,6 @@
   ],
   "اليوم": [
     {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-13",
       "weight": 4,
       "sources": 1
@@ -69,11 +64,6 @@
     }
   ],
   "الاهلي": [
-    {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
     {
       "date": "2026-11-23",
       "weight": 6,
@@ -168,11 +158,6 @@
   ],
   "سعر": [
     {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-18",
       "weight": 7,
       "sources": 1
@@ -217,11 +202,6 @@
   ],
   "سعر الدولار": [
     {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-26",
       "weight": 4,
       "sources": 1
@@ -239,11 +219,6 @@
   ],
   "الدولار": [
     {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-26",
       "weight": 4,
       "sources": 1
@@ -260,11 +235,6 @@
     }
   ],
   "الدولار اليوم": [
-    {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
     {
       "date": "2026-11-26",
       "weight": 4,
@@ -427,6 +397,11 @@
       "date": "2026-12-12",
       "weight": 6,
       "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
     }
   ],
   "موعد اذان": [
@@ -497,11 +472,6 @@
   ],
   "البنك": [
     {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-24",
       "weight": 7,
       "sources": 1
@@ -514,6 +484,11 @@
     {
       "date": "2026-12-08",
       "weight": 7,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 4,
       "sources": 1
     }
   ],
@@ -661,11 +636,6 @@
   ],
   "البنك الاهلي": [
     {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    },
-    {
       "date": "2026-11-24",
       "weight": 7,
       "sources": 1
@@ -739,13 +709,6 @@
     {
       "date": "2026-11-16",
       "weight": 5,
-      "sources": 1
-    }
-  ],
-  "نوفمبر": [
-    {
-      "date": "2026-11-12",
-      "weight": 4,
       "sources": 1
     }
   ],
@@ -885,6 +848,11 @@
       "date": "2026-11-29",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "التامين": [
@@ -1005,26 +973,7 @@
       "sources": 1
     }
   ],
-  "اليوم البنك": [
-    {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "طالب": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
   "منتخب": [
-    {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    },
     {
       "date": "2026-11-14",
       "weight": 6,
@@ -1046,33 +995,7 @@
       "sources": 1
     }
   ],
-  "منتخب ملاوي": [
-    {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
-  "ملاوي": [
-    {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
-  "ملاوي لكره": [
-    {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
   "لكره": [
-    {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    },
     {
       "date": "2026-11-14",
       "weight": 6,
@@ -1096,11 +1019,6 @@
   ],
   "لكره القدم": [
     {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-14",
       "weight": 6,
       "sources": 1
@@ -1123,11 +1041,6 @@
   ],
   "القدم": [
     {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    },
-    {
       "date": "2026-11-14",
       "weight": 6,
       "sources": 1
@@ -1148,113 +1061,10 @@
       "sources": 1
     }
   ],
-  "12 نوفمبر": [
-    {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
-  "asu": [
-    {
-      "date": "2026-11-12",
-      "weight": 4,
-      "sources": 1
-    }
-  ],
   "مجلس": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    },
     {
       "date": "2026-11-21",
       "weight": 4,
-      "sources": 1
-    }
-  ],
-  "مجلس الوزراء": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "الوزراء": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "بيب": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "بيب غوارديولا": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "غوارديولا": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "ظافر": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "ظافر العابدين": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "العابدين": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "فساد": [
-    {
-      "date": "2026-11-12",
-      "weight": 7,
-      "sources": 1
-    }
-  ],
-  "lina": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "lina attalah": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
-      "sources": 1
-    }
-  ],
-  "attalah": [
-    {
-      "date": "2026-11-12",
-      "weight": 5,
       "sources": 1
     }
   ],
@@ -5515,6 +5325,11 @@
       "date": "2026-12-12",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "madrid standings": [
@@ -5533,6 +5348,11 @@
     {
       "date": "2026-12-12",
       "weight": 16,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 7,
       "sources": 1
     }
   ],
@@ -6757,6 +6577,11 @@
       "date": "2026-12-12",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 11,
+      "sources": 1
     }
   ],
   "real madrid": [
@@ -6769,12 +6594,22 @@
       "date": "2026-12-12",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "madrid vs": [
     {
       "date": "2026-12-09",
       "weight": 9,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 7,
       "sources": 1
     }
   ],
@@ -7007,6 +6842,11 @@
       "date": "2026-12-10",
       "weight": 7,
       "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "ميلان ضد": [
@@ -7020,6 +6860,11 @@
     {
       "date": "2026-12-10",
       "weight": 7,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 5,
       "sources": 1
     }
   ],
@@ -7048,6 +6893,11 @@
     {
       "date": "2026-12-10",
       "weight": 6,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-13",
+      "weight": 4,
       "sources": 1
     }
   ],
@@ -7250,6 +7100,265 @@
   "رودريغو": [
     {
       "date": "2026-12-12",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "فيروس": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "فيروس كورونا": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "كورونا": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "فيردر": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "فيردر بريمين": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "بريمين": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "بريمين ضد": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "ضد ليفركوزن": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "الريال": [
+    {
+      "date": "2026-12-13",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "الريال ضد": [
+    {
+      "date": "2026-12-13",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "ضد اوساسونا": [
+    {
+      "date": "2026-12-13",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "اوساسونا": [
+    {
+      "date": "2026-12-13",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "vs osasuna": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "osasuna": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "napoli": [
+    {
+      "date": "2026-12-13",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "napoli vs": [
+    {
+      "date": "2026-12-13",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "vs milan": [
+    {
+      "date": "2026-12-13",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "البنك الزراعي": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "الزراعي": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "الزراعي المصري": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "نابولي ضد": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "ضد ميلان": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "weather": [
+    {
+      "date": "2026-12-13",
+      "weight": 9,
+      "sources": 1
+    }
+  ],
+  "weather tomorrow": [
+    {
+      "date": "2026-12-13",
+      "weight": 9,
+      "sources": 1
+    }
+  ],
+  "tomorrow": [
+    {
+      "date": "2026-12-13",
+      "weight": 9,
+      "sources": 1
+    }
+  ],
+  "hoffenheim": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "hoffenheim vs": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "vs bayern": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "bayern": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "bayern munich": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "munich": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "munich standings": [
+    {
+      "date": "2026-12-13",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "real sociedad": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "sociedad": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "sociedad vs": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "vs getafe": [
+    {
+      "date": "2026-12-13",
+      "weight": 4,
+      "sources": 1
+    }
+  ],
+  "getafe": [
+    {
+      "date": "2026-12-13",
       "weight": 4,
       "sources": 1
     }
