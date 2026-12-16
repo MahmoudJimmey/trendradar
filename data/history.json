@@ -949,6 +949,14 @@
         "views": null,
         "posts": null
       }
+    ],
+    "fmt:جي ضد": [
+      {
+        "date": "2026-12-16",
+        "rank": null,
+        "views": null,
+        "posts": null
+      }
     ]
   },
   "keywords": {},
@@ -8100,6 +8108,86 @@
         "views": 500,
         "posts": null
       }
+    ],
+    "gtrend:psg": [
+      {
+        "date": "2026-12-16",
+        "rank": 1,
+        "views": 100,
+        "posts": null
+      }
+    ],
+    "gtrend:ألفيحاء ضد النصر": [
+      {
+        "date": "2026-12-16",
+        "rank": 2,
+        "views": 2000,
+        "posts": null
+      }
+    ],
+    "gtrend:al-fayha vs al-nassr": [
+      {
+        "date": "2026-12-16",
+        "rank": 3,
+        "views": 500,
+        "posts": null
+      }
+    ],
+    "gtrend:بي اس جي ضد صن داونز": [
+      {
+        "date": "2026-12-16",
+        "rank": 4,
+        "views": 5000,
+        "posts": null
+      }
+    ],
+    "gtrend:psg vs mamelodi sundowns": [
+      {
+        "date": "2026-12-16",
+        "rank": 5,
+        "views": 2000,
+        "posts": null
+      }
+    ],
+    "gtrend:صقيع": [
+      {
+        "date": "2026-12-16",
+        "rank": 6,
+        "views": 2000,
+        "posts": null
+      }
+    ],
+    "gtrend:شادي خفاجة": [
+      {
+        "date": "2026-12-16",
+        "rank": 7,
+        "views": 200,
+        "posts": null
+      }
+    ],
+    "gtrend:الشباب ضد نيوم": [
+      {
+        "date": "2026-12-16",
+        "rank": 8,
+        "views": 200,
+        "posts": null
+      }
+    ],
+    "gtrend:يانغ أفريكانز": [
+      {
+        "date": "2026-12-16",
+        "rank": 9,
+        "views": 200,
+        "posts": null
+      }
+    ],
+    "gtrend:الفتح ضد الخلود": [
+      {
+        "date": "2026-12-16",
+        "rank": 10,
+        "views": 200,
+        "posts": null
+      }
     ]
   },
   "rising": {},
@@ -8608,7 +8696,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 27,
+        "rank": 28,
         "views": null,
         "posts": null
       }
@@ -8862,7 +8950,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 18,
+        "rank": 17,
         "views": null,
         "posts": null
       }
@@ -9116,7 +9204,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 24,
+        "rank": 21,
         "views": null,
         "posts": null
       }
@@ -9630,7 +9718,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 15,
+        "rank": 16,
         "views": null,
         "posts": null
       }
@@ -9884,7 +9972,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 33,
+        "rank": 34,
         "views": null,
         "posts": null
       }
@@ -11312,7 +11400,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 42,
+        "rank": 40,
         "views": null,
         "posts": null
       }
@@ -11566,7 +11654,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 23,
+        "rank": 27,
         "views": null,
         "posts": null
       }
@@ -12056,7 +12144,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 21,
+        "rank": 24,
         "views": null,
         "posts": null
       }
@@ -12310,7 +12398,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 40,
+        "rank": 42,
         "views": null,
         "posts": null
       }
@@ -13637,24 +13725,6 @@
     ],
     "apple:1877135052": [
       {
-        "date": "2026-10-29",
-        "rank": 31,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-30",
-        "rank": 30,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-31",
-        "rank": 30,
-        "views": null,
-        "posts": null
-      },
-      {
         "date": "2026-11-01",
         "rank": 31,
         "views": null,
@@ -13867,6 +13937,12 @@
       {
         "date": "2026-12-13",
         "rank": 47,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-16",
+        "rank": 48,
         "views": null,
         "posts": null
       }
@@ -14296,7 +14372,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 17,
+        "rank": 18,
         "views": null,
         "posts": null
       }
@@ -14550,7 +14626,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 26,
+        "rank": 25,
         "views": null,
         "posts": null
       }
@@ -16090,7 +16166,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 34,
+        "rank": 33,
         "views": null,
         "posts": null
       }
@@ -16526,7 +16602,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 39,
+        "rank": 43,
         "views": null,
         "posts": null
       }
@@ -16780,7 +16856,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 12,
+        "rank": 10,
         "views": null,
         "posts": null
       }
@@ -17542,7 +17618,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 28,
+        "rank": 26,
         "views": null,
         "posts": null
       }
@@ -17796,48 +17872,12 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 48,
+        "rank": 46,
         "views": null,
         "posts": null
       }
     ],
     "apple:1775936888": [
-      {
-        "date": "2026-10-26",
-        "rank": 46,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-27",
-        "rank": 45,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-28",
-        "rank": 46,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-29",
-        "rank": 44,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-30",
-        "rank": 45,
-        "views": null,
-        "posts": null
-      },
-      {
-        "date": "2026-10-31",
-        "rank": 45,
-        "views": null,
-        "posts": null
-      },
       {
         "date": "2026-11-01",
         "rank": 41,
@@ -18063,6 +18103,12 @@
       {
         "date": "2026-12-10",
         "rank": 44,
+        "views": null,
+        "posts": null
+      },
+      {
+        "date": "2026-12-16",
+        "rank": 49,
         "views": null,
         "posts": null
       }
@@ -19456,7 +19502,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 44,
+        "rank": 41,
         "views": null,
         "posts": null
       }
@@ -20218,7 +20264,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 37,
+        "rank": 38,
         "views": null,
         "posts": null
       }
@@ -20472,7 +20518,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 11,
+        "rank": 13,
         "views": null,
         "posts": null
       }
@@ -20588,7 +20634,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 16,
+        "rank": 15,
         "views": null,
         "posts": null
       }
@@ -21838,7 +21884,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 50,
+        "rank": 47,
         "views": null,
         "posts": null
       }
@@ -22576,7 +22622,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 10,
+        "rank": 12,
         "views": null,
         "posts": null
       }
@@ -23362,7 +23408,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 46,
+        "rank": 44,
         "views": null,
         "posts": null
       }
@@ -23438,7 +23484,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 41,
+        "rank": 37,
         "views": null,
         "posts": null
       }
@@ -23916,7 +23962,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 25,
+        "rank": 22,
         "views": null,
         "posts": null
       }
@@ -24196,7 +24242,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 29,
+        "rank": 30,
         "views": null,
         "posts": null
       }
@@ -24374,7 +24420,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 47,
+        "rank": 50,
         "views": null,
         "posts": null
       }
@@ -24512,7 +24558,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 30,
+        "rank": 29,
         "views": null,
         "posts": null
       }
@@ -24752,7 +24798,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 38,
+        "rank": 39,
         "views": null,
         "posts": null
       }
@@ -24858,7 +24904,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 13,
+        "rank": 11,
         "views": null,
         "posts": null
       }
@@ -25012,7 +25058,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 22,
+        "rank": 20,
         "views": null,
         "posts": null
       }
@@ -25038,7 +25084,7 @@
       },
       {
         "date": "2026-12-16",
-        "rank": 20,
+        "rank": 23,
         "views": null,
         "posts": null
       }

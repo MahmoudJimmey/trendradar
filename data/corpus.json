@@ -3177,11 +3177,21 @@
       "date": "2026-11-26",
       "weight": 5,
       "sources": 1
+    },
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
     }
   ],
   "الفتح ضد": [
     {
       "date": "2026-11-26",
+      "weight": 5,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-16",
       "weight": 5,
       "sources": 1
     }
@@ -5578,11 +5588,21 @@
       "date": "2026-12-08",
       "weight": 7,
       "sources": 1
+    },
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
     }
   ],
   "النصر": [
     {
       "date": "2026-12-08",
+      "weight": 7,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-16",
       "weight": 7,
       "sources": 1
     }
@@ -5623,6 +5643,11 @@
       "date": "2026-12-12",
       "weight": 7,
       "sources": 1
+    },
+    {
+      "date": "2026-12-16",
+      "weight": 6,
+      "sources": 1
     }
   ],
   "al nassr": [
@@ -5635,6 +5660,11 @@
       "date": "2026-12-12",
       "weight": 7,
       "sources": 1
+    },
+    {
+      "date": "2026-12-16",
+      "weight": 6,
+      "sources": 1
     }
   ],
   "nassr": [
@@ -5646,6 +5676,11 @@
     {
       "date": "2026-12-12",
       "weight": 7,
+      "sources": 1
+    },
+    {
+      "date": "2026-12-16",
+      "weight": 6,
       "sources": 1
     }
   ],
@@ -7105,6 +7140,216 @@
     {
       "date": "2026-12-16",
       "weight": 6,
+      "sources": 1
+    }
+  ],
+  "psg": [
+    {
+      "date": "2026-12-16",
+      "weight": 11,
+      "sources": 1
+    }
+  ],
+  "الفيحاء": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "الفيحاء ضد": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "al fayha": [
+    {
+      "date": "2026-12-16",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "fayha": [
+    {
+      "date": "2026-12-16",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "fayha vs": [
+    {
+      "date": "2026-12-16",
+      "weight": 6,
+      "sources": 1
+    }
+  ],
+  "بي اس": [
+    {
+      "date": "2026-12-16",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "اس جي": [
+    {
+      "date": "2026-12-16",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "جي ضد": [
+    {
+      "date": "2026-12-16",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "ضد صن": [
+    {
+      "date": "2026-12-16",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "صن داونز": [
+    {
+      "date": "2026-12-16",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "داونز": [
+    {
+      "date": "2026-12-16",
+      "weight": 8,
+      "sources": 1
+    }
+  ],
+  "psg vs": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "vs mamelodi": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "mamelodi": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "mamelodi sundowns": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "sundowns": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "صقيع": [
+    {
+      "date": "2026-12-16",
+      "weight": 7,
+      "sources": 1
+    }
+  ],
+  "شادي": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "شادي خفاجه": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "خفاجه": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "الشباب": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "الشباب ضد": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "ضد نيوم": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "نيوم": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "يانغ": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "يانغ افريكانز": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "افريكانز": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "ضد الخلود": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
+      "sources": 1
+    }
+  ],
+  "الخلود": [
+    {
+      "date": "2026-12-16",
+      "weight": 5,
       "sources": 1
     }
   ]
