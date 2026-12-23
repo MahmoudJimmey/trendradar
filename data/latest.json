@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T12:25:24.927Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T11:59:50.631Z",
+  "date": "2026-12-23",
   "country": "EG",
   "dateRange": "7DAY",
   "sample": false,
-  "daysOfHistory": 102,
+  "daysOfHistory": 103,
   "summary": {
-    "formats": 2,
-    "formatsSpiking": 1,
-    "formatsActionable": 1,
-    "tracked": 62,
+    "formats": 0,
+    "formatsSpiking": 0,
+    "formatsActionable": 0,
+    "tracked": 60,
     "sounds": 0,
     "hashtags": 0,
     "newToday": 0,
@@ -34,553 +34,438 @@
       "status": "ok",
       "count": 5,
       "note": "tagging: Real estate, Automotive, Football, Food, TV & film — everything else still collected",
-      "at": "2026-12-22T12:25:16.943Z"
-    },
-    {
-      "source": "tiktok-keywords",
-      "status": "error",
-      "count": 0,
-      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.236Z"
-    },
-    {
-      "source": "tiktok-hashtags:ALL",
-      "status": "error",
-      "count": 0,
-      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.242Z"
+      "at": "2026-12-23T11:59:40.864Z"
     },
     {
       "source": "tiktok-sounds:ALL",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.257Z"
+      "at": "2026-12-23T11:59:41.263Z"
     },
     {
-      "source": "tiktok-hashtags:NEWS_AND_ENTERTAINMENT",
+      "source": "tiktok-keywords",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.499Z"
+      "at": "2026-12-23T11:59:41.277Z"
     },
     {
       "source": "tiktok-sounds:ARABIC_POP",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.506Z"
+      "at": "2026-12-23T11:59:41.585Z"
     },
     {
-      "source": "tiktok-hashtags:GAMES",
+      "source": "tiktok-hashtags:ALL",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.733Z"
+      "at": "2026-12-23T11:59:41.746Z"
     },
     {
       "source": "tiktok-sounds:POP",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.781Z"
+      "at": "2026-12-23T11:59:41.807Z"
     },
     {
-      "source": "tiktok-hashtags:FOOD_AND_BEVERAGE",
+      "source": "tiktok-hashtags:NEWS_AND_ENTERTAINMENT",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:17.992Z"
+      "at": "2026-12-23T11:59:41.973Z"
     },
     {
       "source": "tiktok-sounds:HIP_HOP_RAP",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.028Z"
+      "at": "2026-12-23T11:59:42.068Z"
     },
     {
-      "source": "tiktok-hashtags:SPORTS_AND_OUTDOOR",
+      "source": "tiktok-hashtags:GAMES",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.188Z"
+      "at": "2026-12-23T11:59:42.197Z"
     },
     {
       "source": "tiktok-sounds:ELECTRONIC",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.299Z"
+      "at": "2026-12-23T11:59:42.328Z"
     },
     {
-      "source": "tiktok-hashtags:BEAUTY_AND_PERSONAL_CARE",
+      "source": "tiktok-hashtags:FOOD_AND_BEVERAGE",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.394Z"
+      "at": "2026-12-23T11:59:42.454Z"
     },
     {
       "source": "tiktok-sounds:DANCE",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.490Z"
+      "at": "2026-12-23T11:59:42.553Z"
     },
     {
-      "source": "tiktok-hashtags:APPAREL_AND_ACCESSORIES",
+      "source": "tiktok-hashtags:SPORTS_AND_OUTDOOR",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.595Z"
+      "at": "2026-12-23T11:59:42.675Z"
     },
     {
       "source": "tiktok-sounds:R_AND_B",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.698Z"
+      "at": "2026-12-23T11:59:42.785Z"
     },
     {
-      "source": "tiktok-hashtags:TECH_AND_ELECTRONICS",
+      "source": "tiktok-hashtags:BEAUTY_AND_PERSONAL_CARE",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.844Z"
+      "at": "2026-12-23T11:59:42.895Z"
     },
     {
       "source": "tiktok-sounds:ROCK",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:18.984Z"
+      "at": "2026-12-23T11:59:43.011Z"
     },
     {
-      "source": "tiktok-hashtags:EDUCATION",
+      "source": "tiktok-hashtags:APPAREL_AND_ACCESSORIES",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.092Z"
+      "at": "2026-12-23T11:59:43.113Z"
     },
     {
       "source": "tiktok-sounds:LATIN",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.213Z"
+      "at": "2026-12-23T11:59:43.251Z"
     },
     {
-      "source": "tiktok-hashtags:HEALTH",
+      "source": "tiktok-hashtags:TECH_AND_ELECTRONICS",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.299Z"
+      "at": "2026-12-23T11:59:43.349Z"
     },
     {
       "source": "tiktok-sounds:AFRO-POP",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.411Z"
+      "at": "2026-12-23T11:59:43.474Z"
     },
     {
-      "source": "tiktok-hashtags:TRAVEL",
+      "source": "tiktok-hashtags:EDUCATION",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.483Z"
+      "at": "2026-12-23T11:59:43.580Z"
     },
     {
       "source": "tiktok-sounds:TURKISH_POP",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.626Z"
+      "at": "2026-12-23T11:59:43.700Z"
     },
     {
-      "source": "tiktok-hashtags:VEHICLE_AND_TRANSPORTATION",
+      "source": "tiktok-hashtags:HEALTH",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.668Z"
+      "at": "2026-12-23T11:59:43.839Z"
     },
     {
       "source": "tiktok-sounds:CLASSICAL",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.828Z"
+      "at": "2026-12-23T11:59:43.957Z"
     },
     {
-      "source": "tiktok-hashtags:HOME_IMPROVEMENT",
+      "source": "tiktok-hashtags:TRAVEL",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:19.885Z"
+      "at": "2026-12-23T11:59:44.055Z"
     },
     {
       "source": "tiktok-sounds:JAZZ",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.047Z"
-    },
-    {
-      "source": "tiktok-hashtags:HOUSEHOLD_PRODUCTS",
-      "status": "error",
-      "count": 0,
-      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.077Z"
+      "at": "2026-12-23T11:59:44.176Z"
     },
     {
       "source": "tiktok-sounds:COUNTRY",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.272Z"
-    },
-    {
-      "source": "tiktok-hashtags:BABY_KIDS_AND_MATERNITY",
-      "status": "error",
-      "count": 0,
-      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.337Z"
+      "at": "2026-12-23T11:59:44.405Z"
     },
     {
       "source": "tiktok-sounds:REGGAE",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.463Z"
+      "at": "2026-12-23T11:59:44.715Z"
     },
     {
-      "source": "tiktok-hashtags:PETS",
+      "source": "tiktok-hashtags:VEHICLE_AND_TRANSPORTATION",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.538Z"
+      "at": "2026-12-23T11:59:44.741Z"
     },
     {
       "source": "tiktok-sounds:SOUNDTRACK",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.661Z"
+      "at": "2026-12-23T11:59:44.951Z"
+    },
+    {
+      "source": "tiktok-hashtags:HOME_IMPROVEMENT",
+      "status": "error",
+      "count": 0,
+      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
+      "at": "2026-12-23T11:59:45.007Z"
+    },
+    {
+      "source": "tiktok-hashtags:HOUSEHOLD_PRODUCTS",
+      "status": "error",
+      "count": 0,
+      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
+      "at": "2026-12-23T11:59:45.225Z"
+    },
+    {
+      "source": "tiktok-hashtags:BABY_KIDS_AND_MATERNITY",
+      "status": "error",
+      "count": 0,
+      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
+      "at": "2026-12-23T11:59:45.483Z"
+    },
+    {
+      "source": "tiktok-hashtags:PETS",
+      "status": "error",
+      "count": 0,
+      "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
+      "at": "2026-12-23T11:59:45.917Z"
     },
     {
       "source": "tiktok-hashtags:FINANCIAL_SERVICES",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:20.791Z"
+      "at": "2026-12-23T11:59:46.179Z"
     },
     {
       "source": "tiktok-hashtags:LIFE_SERVICES",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:21.002Z"
+      "at": "2026-12-23T11:59:46.401Z"
     },
     {
       "source": "tiktok-hashtags:BUSINESS_SERVICES",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:21.207Z"
+      "at": "2026-12-23T11:59:46.617Z"
     },
     {
       "source": "google-trends",
       "status": "ok",
       "count": 10,
       "note": "Trending Now RSS, geo=EG",
-      "at": "2026-12-22T12:25:21.489Z"
+      "at": "2026-12-23T11:59:46.964Z"
     },
     {
       "source": "google-trends-api",
       "status": "skipped",
       "count": 0,
       "note": "GOOGLE_TRENDS_API_KEY or TREND_SEED_TERMS not set",
-      "at": "2026-12-22T12:25:21.489Z"
+      "at": "2026-12-23T11:59:46.965Z"
     },
     {
       "source": "apple-music",
       "status": "ok",
       "count": 50,
-      "note": "updated Tue, 22 Dec 2026 12:25:21 +0000",
-      "at": "2026-12-22T12:25:21.795Z"
+      "note": "updated Wed, 23 Dec 2026 11:59:47 +0000",
+      "at": "2026-12-23T11:59:47.457Z"
     },
     {
       "source": "youtube",
       "status": "error",
       "count": 0,
       "note": "HTTP 400 from www.googleapis.com: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"errors\": [\n      {\n        \"message\": \"API key not valid. Please pass a valid API key.\",\n        \"domain\": \"global\",\n        \"reason\": \"b",
-      "at": "2026-12-22T12:25:22.092Z"
+      "at": "2026-12-23T11:59:47.567Z"
     },
     {
       "source": "instagram-audio:music",
       "status": "error",
       "count": 0,
       "note": "Invalid OAuth access token - Cannot parse access token [code 190] — Token is invalid or expired. IG_ACCESS_TOKEN must be a long-lived Page token from FACEBOOK Login — Instagram Login tokens do not work on this endpoint at all.",
-      "at": "2026-12-22T12:25:22.174Z"
+      "at": "2026-12-23T11:59:47.663Z"
     },
     {
       "source": "instagram-audio:original_sound",
       "status": "error",
       "count": 0,
       "note": "Invalid OAuth access token - Cannot parse access token [code 190] — Token is invalid or expired. IG_ACCESS_TOKEN must be a long-lived Page token from FACEBOOK Login — Instagram Login tokens do not work on this endpoint at all.",
-      "at": "2026-12-22T12:25:22.206Z"
+      "at": "2026-12-23T11:59:47.699Z"
     },
     {
       "source": "instagram-panel",
       "status": "error",
       "count": 0,
-      "note": "all 2 accounts failed — HTTP 400 from graph.facebook.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AtcqGWnW4EOW9135KzUfHqY\"}}",
-      "at": "2026-12-22T12:25:22.347Z"
+      "note": "all 2 accounts failed — HTTP 400 from graph.facebook.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AEnpUmSWaV8TgPmAHxMS5Xw\"}}",
+      "at": "2026-12-23T11:59:47.793Z"
     },
     {
       "source": "tiktok-seed-probe:challenge",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:22.618Z"
+      "at": "2026-12-23T11:59:48.077Z"
     },
     {
       "source": "tiktok-seed-probe:تحدي",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:22.817Z"
+      "at": "2026-12-23T11:59:48.302Z"
     },
     {
       "source": "tiktok-seed-probe:80s",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:23.043Z"
+      "at": "2026-12-23T11:59:48.565Z"
     },
     {
       "source": "tiktok-seed-probe:الثمانينات",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:23.231Z"
+      "at": "2026-12-23T11:59:48.781Z"
     },
     {
       "source": "tiktok-seed-probe:90s",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:23.429Z"
+      "at": "2026-12-23T11:59:48.997Z"
     },
     {
       "source": "tiktok-seed-probe:قبل وبعد",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:23.648Z"
+      "at": "2026-12-23T11:59:49.234Z"
     },
     {
       "source": "tiktok-seed-probe:before after",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:23.871Z"
+      "at": "2026-12-23T11:59:49.490Z"
     },
     {
       "source": "tiktok-seed-probe:transition",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:24.065Z"
+      "at": "2026-12-23T11:59:49.717Z"
     },
     {
       "source": "tiktok-seed-probe:room tour",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:24.298Z"
+      "at": "2026-12-23T11:59:49.942Z"
     },
     {
       "source": "tiktok-seed-probe:روم تور",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:24.485Z"
+      "at": "2026-12-23T11:59:50.165Z"
     },
     {
       "source": "tiktok-seed-probe:pov",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:24.710Z"
+      "at": "2026-12-23T11:59:50.391Z"
     },
     {
       "source": "tiktok-seed-probe:rate my",
       "status": "error",
       "count": 0,
       "note": "TikTok API code 40105: Access token is incorrect or has been revoked.",
-      "at": "2026-12-22T12:25:24.902Z"
+      "at": "2026-12-23T11:59:50.616Z"
     },
     {
       "source": "format-detection",
       "status": "ok",
-      "count": 2,
-      "note": "1 spiking phrases from 35 n-grams",
-      "at": "2026-12-22T12:25:24.926Z"
+      "count": 0,
+      "note": "0 spiking phrases from 24 n-grams",
+      "at": "2026-12-23T11:59:50.630Z"
     }
   ],
   "sections": {
-    "formats": [
-      {
-        "key": "fmt:ضد عمرانيه",
-        "label": "ضد عمرانيه",
-        "phrase": "ضد عمرانيه",
-        "weight": 5,
-        "baseline": 0,
-        "peakBefore": 0,
-        "lift": 6,
-        "breadth": 1,
-        "sources": [
-          "searchDemand"
-        ],
-        "daysSeen": 1,
-        "isNew": true,
-        "firstSeen": "2026-12-22",
-        "archetypes": [
-          "versus"
-        ],
-        "archetypeLabels": [
-          "Versus"
-        ],
-        "relevance": 0,
-        "verticals": [],
-        "score": 9.66,
-        "status": "unseen",
-        "examples": [
-          {
-            "text": "كونياسبور ضد عمرانية سبور",
-            "source": "searchDemand",
-            "ref": "gtrend:كونياسبور ضد عمرانية سبور"
-          }
-        ],
-        "isRTL": true,
-        "isSeed": false,
-        "cluster": {
-          "hashtags": [],
-          "sounds": [],
-          "keywords": [],
-          "queries": [
-            {
-              "label": "كونياسبور ضد عمرانية سبور",
-              "traffic": "200+"
-            }
-          ],
-          "creators": [],
-          "hasClearedSound": false
-        },
-        "relatedHashtags": [],
-        "hasClearedSound": false,
-        "playbook": [
-          {
-            "archetype": "Versus",
-            "vertical": "general",
-            "line": "Same conditions, two subjects, identical tests. Never declare the winner in the caption."
-          }
-        ],
-        "verdict": "act-now",
-        "variants": [],
-        "variantCount": 0
-      },
-      {
-        "key": "fmt:expectation vs reality",
-        "label": "expectation vs reality",
-        "phrase": "expectation vs reality",
-        "weight": 0,
-        "lift": null,
-        "breadth": 0,
-        "sources": [],
-        "daysSeen": null,
-        "isNew": false,
-        "isSeed": true,
-        "archetypes": [
-          "versus",
-          "expectation"
-        ],
-        "archetypeLabels": [
-          "versus",
-          "expectation"
-        ],
-        "relevance": 0,
-        "verticals": [],
-        "score": 0,
-        "status": "watching",
-        "verdict": "monitor",
-        "cluster": {
-          "hashtags": [],
-          "sounds": [],
-          "keywords": [],
-          "queries": [
-            {
-              "label": "كونياسبور ضد عمرانية سبور",
-              "traffic": "200+"
-            }
-          ],
-          "creators": [],
-          "hasClearedSound": false
-        },
-        "relatedHashtags": [],
-        "hasClearedSound": false,
-        "playbook": [
-          {
-            "archetype": "Versus",
-            "vertical": "general",
-            "line": "Same conditions, two subjects, identical tests. Never declare the winner in the caption."
-          },
-          {
-            "archetype": "Expectation vs reality",
-            "vertical": "general",
-            "line": "Show the promise, then the reality, with no commentary in between."
-          }
-        ],
-        "examples": [],
-        "isRTL": false
-      }
-    ],
+    "formats": [],
     "sounds": [],
     "hashtags": [],
     "keywords": [],
     "searchDemand": [
       {
-        "key": "gtrend:جنازه الفنان محمد منير",
-        "label": "جنازه الفنان محمد منير",
+        "key": "gtrend:بوابة الوظائف الحكومية",
+        "label": "بوابة الوظائف الحكومية",
         "rank": 1,
-        "views": 2000,
+        "views": 200,
         "posts": null,
-        "approxTraffic": "2000+",
-        "pubDate": "Tue, 22 Dec 2026 04:10:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRyeb3O4yhQBjBQ5mBbMciKkPVAe0qni09i613lfr93Z6EQCSgea-PwjGu8y4",
+        "approxTraffic": "200+",
+        "pubDate": "Wed, 23 Dec 2026 03:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9D1fqST30AvMHGC--L_9teuUQ6U71MJv0FTC_43ELIymcVVnMJvmWoBGv3rM",
         "why": [
           {
-            "title": "محمد صلاح ينعى الكينج محمد منير بصورة مؤثرة",
-            "url": "https://www.youm7.com/story/2026/12/22/%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D9%86%D8%B9%D9%89-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%AC-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%A8%D8%B5%D9%88%D8%B1%D8%A9-%D9%85%D8%A4%D8%AB%D8%B1%D8%A9/7664729",
+            "title": "«التنظيم والإدارة» يعلن إتاحة المنصة الوطنية للتأهيل والتوظيف الحكومي لحوكمة منظومة التوظيف بالجهاز الإداري للدولة",
+            "url": "https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A-%D9%84%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A8%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%B2-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A9/",
+            "source": "الهيئة العامة للاستعلامات"
+          },
+          {
+            "title": "التنظيم والإدارة يتيح الاستعلام عن مواعيد الاختبارات لشغل وظائف بوزارة النقل",
+            "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%8A%D8%AA%D9%8A%D8%AD-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D9%84%D8%A7%D9%85-%D8%B9%D9%86-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%B4%D8%BA%D9%84-%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A8%D9%88%D8%B2%D8%A7%D8%B1%D8%A9/7665975",
             "source": "اليوم السابع"
           },
           {
-            "title": "أكاديمية الفنون تنظم لفتة وفاء وتقدير للراحل محمد منير فى شارع المبدعين",
-            "url": "https://www.youm7.com/story/2026/12/22/%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%85-%D9%84%D9%81%D8%AA%D8%A9-%D9%88%D9%81%D8%A7%D8%A1-%D9%88%D8%AA%D9%82%D8%AF%D9%8A%D8%B1-%D9%84%D9%84%D8%B1%D8%A7%D8%AD%D9%84-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D9%81%D9%89/7664483",
-            "source": "اليوم السابع"
-          },
-          {
-            "title": "وفاة الفنان محمد منير بعد صراع مع المرض عن عمر ناهز 72 عامًا",
-            "url": "https://www.elconsolto.com/cases-reports/cases-reports-news/details/2026/12/21/3097065/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%B5%D8%B1%D8%A7%D8%B9-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%B1%D8%B6-%D8%B9%D9%86-%D8%B9%D9%85%D8%B1-%D9%86%D8%A7%D9%87%D8%B2-72-%D8%B9%D8%A7%D9%85-%D8%A7",
-            "source": "الكونسلتو"
+            "title": "\"التنظيم والإدارة\": شهادة تأهيل سارية لمدة 3 سنوات شرط للتقدم لشغل الوظائف القيادية",
+            "url": "https://gate.ahram.org.eg/News/6037723.aspx",
+            "source": "بوابة الأهرام"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -607,42 +492,42 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 1
           }
         ]
       },
       {
-        "key": "gtrend:ليبيا",
-        "label": "ليبيا",
+        "key": "gtrend:الطريق الدائري",
+        "label": "الطريق الدائري",
         "rank": 2,
-        "views": 1000,
+        "views": 200,
         "posts": null,
-        "approxTraffic": "1000+",
-        "pubDate": "Tue, 22 Dec 2026 04:10:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnVuXA52b3rq9yYJ3JcYq9vjDOIMDWJQKPBL0_zZuTuU1XEwlhKUiLddXRYHA",
+        "approxTraffic": "200+",
+        "pubDate": "Wed, 23 Dec 2026 03:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLqfzhK9LuL6d8tWkkMoP90PKwmJkS5RlkdhryLzpUUQoOexNir6JDM-AxdcI",
         "why": [
           {
-            "title": "ليبيا.. تسمية صدام حفتر قائدًا عامًا لـ\"الجيش الوطني\" خلفًا لوالده",
-            "url": "https://arabic.cnn.com/middle-east/article/2026/12/21/libya-saddam-haftar-appointed-commander-national-army-chief-succeeding-father",
-            "source": "CNN Arabic"
+            "title": "التنمية المحلية: الإنترلوك يخفض تكلفة رصف الشوارع الداخلية بالقرى والمدن 35%",
+            "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%84%D9%88%D9%83-%D9%8A%D8%AE%D9%81%D8%B6-%D8%AA%D9%83%D9%84%D9%81%D8%A9-%D8%B1%D8%B5%D9%81-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%B1%D9%89-%D9%88%D8%A7%D9%84%D9%85%D8%AF%D9%86/7664363",
+            "source": "اليوم السابع"
           },
           {
-            "title": "ماذا نعرف عن صدام حفتر، القائد العام لقوات شرق ليبيا؟",
-            "url": "https://www.bbc.com/arabic/watch/c6eqqnrz4z9jo",
-            "source": "BBC"
+            "title": "«نقل النواب» تعقد اجتماعًا لمتابعة إجراءات صرف التعويضات والتبرعات لأسر الضحايا والمصابين في «حادث الوراق»",
+            "url": "https://www.almasryalyoum.com/news/details/4445382",
+            "source": "المصري اليوم"
           },
           {
-            "title": "خليفة حفتر يتنحى من قيادة الجيش الليبي والبرلمان يكلّف ابنه صدام",
-            "url": "https://www.alarabiya.net/north-africa/libya/2026/12/21/%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D8%AD%D9%81%D8%AA%D8%B1-%D9%8A%D8%AA%D9%86-%D8%AD%D9%89-%D9%85%D9%86-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A-%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%8A%D9%83%D9%84-%D9%81-%D8%A7%D8%A8%D9%86%D9%87-%D8%B5%D8%AF%D8%A7%D9%85",
-            "source": "العربية"
+            "title": "الطرق تحت مجهر البرلمان مجددًا",
+            "url": "https://gate.ahram.org.eg/Massai/News/6037953.aspx",
+            "source": "بوابة الأهرام"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -669,104 +554,105 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 2
           }
         ]
       },
       {
-        "key": "gtrend:كونياسبور ضد عمرانية سبور",
-        "label": "كونياسبور ضد عمرانية سبور",
+        "key": "gtrend:وزير المالية",
+        "label": "وزير المالية",
         "rank": 3,
-        "views": 200,
+        "views": 100,
         "posts": null,
-        "approxTraffic": "200+",
-        "pubDate": "Tue, 22 Dec 2026 03:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU5aCYmv4x1sxc6FegqUZNSszwoHnx8EcFvPa5CABfn0Yr57axKszS4XslIL4",
+        "approxTraffic": "100+",
+        "pubDate": "Wed, 23 Dec 2026 02:30:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLrmYXfsfRp_oDoDk-PEkpMhKnML1P_OBb5E5MC89zaFOe0jo1qQPsGM11tpw",
         "why": [
           {
-            "title": "مصطفى محمد يقود هجوم كونيا سبور أمام عمرانية ضمن منافسات كأس تركيا",
-            "url": "https://www.youm7.com/story/2026/12/22/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D9%8A%D9%82%D9%88%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%88%D9%86%D9%8A%D8%A7-%D8%B3%D8%A8%D9%88%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%B6%D9%85%D9%86-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A7%D8%AA/7664619",
+            "title": "وزير المالية: 250 ألف مواطن انضموا للنظام الضريبى المبسط",
+            "url": "https://www.youm7.com/story/2026/12/23/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-250-%D8%A3%D9%84%D9%81-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A7%D9%86%D8%B6%D9%85%D9%88%D8%A7-%D9%84%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%89-%D8%A7%D9%84%D9%85%D8%A8%D8%B3%D8%B7/7665525",
             "source": "اليوم السابع"
           },
           {
-            "title": "موقف مصطفى محمد.. تشكيل كونيا سبور لمواجهة أيوب سبور في الدوري التركي",
-            "url": "https://www.yallakora.com/turkish-super-lig/3039/news/578570/%D9%85%D9%88%D9%82%D9%81-%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D9%83%D9%88%D9%86%D9%8A%D8%A7-%D8%B3%D8%A8%D9%88%D8%B1-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A3%D9%8A%D9%88%D8%A8-%D8%B3%D8%A8%D9%88%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A",
-            "source": "يلاكورة"
+            "title": "وزير المالية: 1.2 تريليون جنيه حصيلة الضرائب بدون زيادات على الممولين",
+            "url": "https://www.elbalad.news/7228921",
+            "source": "صدى البلد"
           },
           {
-            "title": "فوز كونيا على أيوب وتعادل اسطنبول مع ايرزوروم في الدوري التركي",
-            "url": "https://www.sabanew.net/story/ar/158006",
-            "source": "https://www.sabanew.net/"
+            "title": "التسهيلات الضريبية.. «بتطلع قماش»",
+            "url": "https://mof.gov.eg/ar/media/learn-more/news-118",
+            "source": "mof.gov.eg"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 1,
-        "rankPrev": null,
-        "rankDelta": null,
+        "firstSeen": "2026-09-29",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 86,
+        "rankPrev": 2,
+        "rankDelta": -1,
         "rank7dAgo": null,
         "rankDelta7d": null,
-        "velocity3d": 0,
+        "velocity3d": -0.01,
         "acceleration": null,
-        "peakRank": 3,
-        "daysSincePeak": 0,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
+        "peakRank": 2,
+        "daysSincePeak": 85,
+        "viewsDelta": -100,
+        "viewsGrowthPct": -50,
         "postsDelta": null,
         "postsGrowthPct": null,
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "emerging",
-        "verdict": "act-now",
-        "runwayDays": 15,
-        "isNew": true,
-        "alerts": [
-          "new-entry",
-          "fast-entry-top-20"
-        ],
+        "stage": "peaking",
+        "verdict": "ride-fast",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-09-29",
+            "rank": 2
+          },
+          {
+            "date": "2026-12-23",
             "rank": 3
           }
         ]
       },
       {
-        "key": "gtrend:المعهد القومي للبحوث الفلكية والجيوفيزيقية",
-        "label": "المعهد القومي للبحوث الفلكية والجيوفيزيقية",
+        "key": "gtrend:travel visa",
+        "label": "travel visa",
         "rank": 4,
-        "views": 1000,
+        "views": 200,
         "posts": null,
-        "approxTraffic": "1000+",
-        "pubDate": "Tue, 22 Dec 2026 03:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlfBBm7pD0gWI_BiCsDEdK29qy90AuXmVgfIH2vyMLSn-0RARwXIQHT_dzZJk",
+        "approxTraffic": "200+",
+        "pubDate": "Wed, 23 Dec 2026 02:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDFZHvJdaNlvGEJzmnSm0Zk9MCbuQRY_4tEqJPrSNUtoXSiM9wWog6Lnx7VFE",
         "why": [
           {
-            "title": "رئيس معهد الفلك يكشف حقيقة حدوث هزة أرضية فى القاهرة",
-            "url": "https://www.youm7.com/story/2026/12/22/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%81%D9%84%D9%83-%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%AD%D8%AF%D9%88%D8%AB-%D9%87%D8%B2%D8%A9-%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/7664702",
-            "source": "اليوم السابع"
+            "title": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa",
+            "url": "https://www.reuters.com/world/americas/brazil-grant-approval-us-ambassador-us-restore-brazilian-diplomats-visa-2026-12-23/",
+            "source": "Reuters"
           },
           {
-            "title": "هزة أرضية بمنطقة سقارة الأثرية.. مسؤول مصري يكشف سببها",
-            "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/22/%D9%87%D8%B2%D8%A9-%D8%A7%D8%B1%D8%B6%D9%8A%D8%A9-%D8%A8%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D8%AB%D8%B1%D9%8A%D8%A9-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D8%B3%D8%A8%D8%A7%D8%A8%D9%87%D8%A7",
-            "source": "العربية"
+            "title": "Secretary Rubio’s Call with Brazilian Foreign Minister Vieira",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2",
+            "source": "U.S. Department of State (.gov)"
           },
           {
-            "title": "هزة أرضية مفاجأة يشعر بها سكان القاهرة والبحوث الفلكية تكشف التفاصيل",
-            "url": "https://www.elbalad.news/7227618",
-            "source": "صدى البلد"
+            "title": "US and Brazil recognize each other’s ambassadors, easing recent tensions",
+            "url": "https://apnews.com/article/us-brazil-rubio-lula-trump-6dc42d4ec23950dbf3b37c54bdb45a45",
+            "source": "AP News"
           }
         ],
-        "isRTL": true,
+        "isRTL": false,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -793,42 +679,42 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 4
           }
         ]
       },
       {
-        "key": "gtrend:انستا باي",
-        "label": "انستا باي",
+        "key": "gtrend:نيمار",
+        "label": "نيمار",
         "rank": 5,
-        "views": 200,
+        "views": 100,
         "posts": null,
-        "approxTraffic": "200+",
-        "pubDate": "Tue, 22 Dec 2026 03:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSDUJ8ssKQWyloHc5kVPUi9UBlaW7IkHUG-LlGO_l_ZsVfHuhFtlWgF-o2mv8",
+        "approxTraffic": "100+",
+        "pubDate": "Wed, 23 Dec 2026 02:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRab1WUZbntpyr2AnF8PwzW90GzFtbth76lmgP2Tg9l9OOEaA1IL7PIWWp-YYo",
         "why": [
           {
-            "title": "رسميًا بعد قرار المركزي.. رسوم خدمات إنستا باي InstaPay Egypt والحد الأقصى للسحب اليومي (تفاصيل)",
-            "url": "https://www.almasryalyoum.com/news/details/4444884",
-            "source": "المصري اليوم"
+            "title": "نيمار يكتب فصلا جديدا في رحلته مع سانتوس",
+            "url": "https://www.skynewsarabia.com/sport/1912878-%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D9%8A%D9%83%D8%AA%D8%A8-%D9%81%D8%B5%D9%84%D8%A7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D8%B1%D8%AD%D9%84%D8%AA%D9%87-%D8%B3%D8%A7%D9%86%D8%AA%D9%88%D8%B3",
+            "source": "سكاي نيوز عربية"
           },
           {
-            "title": "الحد الأقصي للسحب من البنوك وإنستاباي بعد قرار المركزي",
-            "url": "https://www.elbalad.news/7223669",
-            "source": "صدى البلد"
+            "title": "بعيدًا عن الحب: من نفوذ الوالد إلى تكرار مجد 2011.. عندما قرر نيمار تجديد ولائه لسانتوس",
+            "url": "https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%86%D9%8A%D9%85%D8%A7%D8%B1-%D8%B3%D8%A7%D9%86%D8%AA%D9%88%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D9%84%D9%8A%D8%A8%D8%B1%D8%AA%D8%A7%D8%AF%D9%88%D8%B1%D9%8A%D8%B3-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86/blt040df17e9d2f8d8d",
+            "source": "Goal.com"
           },
           {
-            "title": "حدود التحويل عبر إنستاباي.. الحد الأقصى للمعاملة واليومي والشهري",
-            "url": "https://www.masrawy.com/news/news-banking/details/2026/12/19/3096264/%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%B9%D8%A8%D8%B1-%D8%A5%D9%86%D8%B3%D8%AA%D8%A7%D8%A8%D8%A7%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89-%D9%84%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A-%D9%88%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A",
-            "source": "Masrawy"
+            "title": "بعد تجديد العقد.. سانتوس يكشف عن \"الحلم\" الذي يسعى لتحقيقه مع نيمار",
+            "url": "https://arabic.cnn.com/sport/article/2026/12/22/neymar-santos-brazil",
+            "source": "CNN Arabic"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -855,42 +741,42 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 5
           }
         ]
       },
       {
-        "key": "gtrend:محسن رضائي",
-        "label": "محسن رضائي",
+        "key": "gtrend:الكويت",
+        "label": "الكويت",
         "rank": 6,
-        "views": 200,
+        "views": 1000,
         "posts": null,
-        "approxTraffic": "200+",
-        "pubDate": "Tue, 22 Dec 2026 03:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw_uW-eOqbAzfOgKDB7syPPNqiM-4VX2pX-ydhtLhn_aKIRVu3NcbSAKvq9ww",
+        "approxTraffic": "1000+",
+        "pubDate": "Wed, 23 Dec 2026 01:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsFz7YWnwrfV0X4pOH363QIYMGagaTI9-CoES4pbllNLRPNqtBtc3fdL7iWjA",
         "why": [
           {
-            "title": "رداً على اغتيالات في طهران والعراق.. رضائي يتوعد بالانتقام",
-            "url": "https://www.alarabiya.net/iran/2026/12/22/%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B1%D8%B6%D8%A7%D8%A6%D9%8A-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-",
+            "title": "ارتفاع جماعي لمؤشرات بورصة الكويت عند الإغلاق",
+            "url": "https://www.mubasher.info/news/21594506/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%AC%D9%85%D8%A7%D8%B9%D9%8A-%D9%84%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B9%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82",
+            "source": "مباشر"
+          },
+          {
+            "title": "\"كامكو\": تراجع سيولة بورصة الكويت 24% منذ بداية 2026",
+            "url": "https://www.alarabiya.net/aswaq/videos/aswaq-open/2026/12/21/%D9%83%D8%A7%D9%85%D9%83%D9%88-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-24-%D9%85%D9%86%D8%B0-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-2026",
             "source": "العربية"
           },
           {
-            "title": "العراق: طهران تتهم واشنطن بالوقوف وراء ضربة ذي قار وتتوعد بالرد.. التفاصيل",
-            "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261222-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%A7%D9%84%D9%88%D9%82%D9%88%D9%81-%D9%88%D8%B1%D8%A7%D8%A1-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D9%88%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84",
-            "source": "مونت كارلو الدولية"
-          },
-          {
-            "title": "توعّد بـ\"انتقام موجع\".. محسن رضائي يعلق بعد الاغتيالات في إيران والعراق",
-            "url": "https://arabic.cnn.com/middle-east/article/2026/12/22/mohsen-rezaei-comments-following-the-assassinations-in-iran-and-iraq",
-            "source": "CNN Arabic"
+            "title": "بورصة الكويت تغلق تعاملاتها على ارتفاع مؤشرها العام • ارتفاع مؤشر السوق الرئيسي 51.90 نقطة",
+            "url": "https://www.annaharkw.com/Home/Articles/ArticleDetail?id=84d1fa25-1189-4d3b-b6b4-14233b97569d",
+            "source": "annaharkw.com"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -917,42 +803,42 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 6
           }
         ]
       },
       {
-        "key": "gtrend:تأمين",
-        "label": "تأمين",
+        "key": "gtrend:علي ماهر",
+        "label": "علي ماهر",
         "rank": 7,
-        "views": 1000,
+        "views": 200,
         "posts": null,
-        "approxTraffic": "1000+",
-        "pubDate": "Tue, 22 Dec 2026 03:20:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTorgm-sqCm7VMweirGUapnthnGQ7VyYT4y2hTgXIHLcvS94Jjei0Y5EXwyJA",
+        "approxTraffic": "200+",
+        "pubDate": "Wed, 23 Dec 2026 01:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-LW4swe7ajjAumEKXnpaWc2bqPEyGC1rgD1bKiZVRXkXMyDcWOBhGRpDDS8w",
         "why": [
           {
-            "title": "من 2700 لـ3200 جنيه.. التأمينات ترفع الحد الأدنى لأجر الاشتراك من يناير 2027",
-            "url": "https://www.youm7.com/story/2026/12/22/%D9%85%D9%86-2700-%D9%84%D9%803200-%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D8%A3%D8%AC%D8%B1-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83/7664530",
+            "title": "على ماهر يستقر على ضم تسعة محترفين فى معسكر مارس بشكل مبدئى",
+            "url": "https://www.youm7.com/story/2026/12/23/%D8%B9%D9%84%D9%89-%D9%85%D8%A7%D9%87%D8%B1-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D8%B9%D9%84%D9%89-%D8%B6%D9%85-%D8%AA%D8%B3%D8%B9%D8%A9-%D9%85%D8%AD%D8%AA%D8%B1%D9%81%D9%8A%D9%86-%D9%81%D9%89-%D9%85%D8%B9%D8%B3%D9%83%D8%B1-%D9%85%D8%A7%D8%B1%D8%B3/7664248",
             "source": "اليوم السابع"
           },
           {
-            "title": "التأمينات الاجتماعية تعلن رفع الحدين الأدنى والأقصى لأجر الاشتراك التأميني اعتبارا من يناير 2027",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=22122026&id=57b195d5-5ad6-4ba9-8971-259688128e1b",
-            "source": "بوابة الشروق"
+            "title": "4 تحديات.. ماذا ينتظر علي ماهر مع منتخب مصر في مارس؟",
+            "url": "https://www.yallakora.com/can-qualifiers/3028/news/579091/4-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D9%86%D8%AA%D8%B8%D8%B1-%D8%B9%D9%84%D9%8A-%D9%85%D8%A7%D9%87%D8%B1-%D9%85%D8%B9-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-%D9%85%D8%A7%D8%B1%D8%B3-",
+            "source": "يلاكورة"
           },
           {
-            "title": "8500 جنيه من يناير 2027.. موعد تطبيق الحد الأدنى الجديد للأجور والفئات المستفيدة وقيمة الزيادة",
-            "url": "https://www.almasryalyoum.com/news/details/4445290",
-            "source": "المصري اليوم"
+            "title": "علي ماهر يجتمع مع رابطة الأندية لبحث تعديلات جدول الدوري استعدادًا لارتباطات المنتخب",
+            "url": "https://www.soutalomma.com/Article/1265416/%D8%B9%D9%84%D9%8A-%D9%85%D8%A7%D9%87%D8%B1-%D9%8A%D8%AC%D8%AA%D9%85%D8%B9-%D9%85%D8%B9-%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%84%D8%A8%D8%AD%D8%AB-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%AC%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A",
+            "source": "صوت الأمة"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -979,104 +865,109 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 7
           }
         ]
       },
       {
-        "key": "gtrend:يسرائيل كاتس",
-        "label": "يسرائيل كاتس",
+        "key": "gtrend:خصم",
+        "label": "خصم",
         "rank": 8,
-        "views": 200,
+        "views": 100,
         "posts": null,
-        "approxTraffic": "200+",
-        "pubDate": "Tue, 22 Dec 2026 03:20:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjLos5O3r68xEMyBR3notS6Fc2n3PAhsC3r36PKqpEG3hBbD3oc-2Zu7qXT5U",
+        "approxTraffic": "100+",
+        "pubDate": "Wed, 23 Dec 2026 00:50:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5r0SW1UPXvdIs7pauH6EEwcwuX-R6aHTUWndBjtEQKucNrLsmmwEkMsCcoSs",
         "why": [
           {
-            "title": "نتنياهو وضربة إيران.. تفاصيل جديدة تثير غضب آيزنكوت",
-            "url": "https://www.skynewsarabia.com/world/1912862-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%BA%D8%B6%D8%A8-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-            "source": "سكاي نيوز عربية"
+            "title": "الصحة تستعد لإطلاق منظومة سلامتك.. خصومات تصل لـ80% وتقسيط الخدمات الطبية",
+            "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%B3%D9%84%D8%A7%D9%85%D8%AA%D9%83-%D8%AE%D8%B5%D9%88%D9%85%D8%A7%D8%AA-%D8%AA%D8%B5%D9%84-%D9%84%D9%8080-%D9%88%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7665561",
+            "source": "اليوم السابع"
           },
           {
-            "title": "نتانياهو: آيزنكوت ألغى ضربة على إيران.. والأخير يرد: ينشر الأكاذيب كما يتنفس",
-            "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261221-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%84%D8%BA%D9%89-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%8A%D8%B1%D8%AF-%D9%8A%D9%86%D8%B4%D8%B1-%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%B0%D9%8A%D8%A8-%D9%83%D9%85%D8%A7-%D9%8A%D8%AA%D9%86%D9%81%D8%B3",
-            "source": "مونت كارلو الدولية"
+            "title": "الصحة: تخفيضات تصل إلى 70% على جميع أنواع الخدمات الطبية ضمن منظومة \"سلامتك\"",
+            "url": "https://gate.ahram.org.eg/News/6038365.aspx",
+            "source": "بوابة الأهرام"
           },
           {
-            "title": "مسئول إسرائيلي: آيزنكوت يعتزم إبلاغ ترامب بأن الضربات الجوية ليست كافية لإسقاط النظام الإيراني",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=22122026&id=28016963-e2b9-4ce6-9a70-15b4d18384dd",
-            "source": "بوابة الشروق"
+            "title": "الصحة: بدء تسجيل المواطنين في منظومة «سلامتك» الربع الأول من 2027",
+            "url": "https://akhbarelyom.com/news/newdetails/4927465/1/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A8%D8%AF%D8%A1-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%B3%D9%84%D8%A7%D9%85",
+            "source": "بوابة أخبار اليوم الإلكترونية"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 1,
-        "rankPrev": null,
-        "rankDelta": null,
+        "firstSeen": "2026-10-28",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 57,
+        "rankPrev": 7,
+        "rankDelta": -1,
         "rank7dAgo": null,
         "rankDelta7d": null,
         "velocity3d": 0,
         "acceleration": null,
-        "peakRank": 8,
-        "daysSincePeak": 0,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
+        "peakRank": 7,
+        "daysSincePeak": 16,
+        "viewsDelta": -100,
+        "viewsGrowthPct": -50,
         "postsDelta": null,
         "postsGrowthPct": null,
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "emerging",
-        "verdict": "act-now",
-        "runwayDays": 15,
-        "isNew": true,
-        "alerts": [
-          "new-entry",
-          "fast-entry-top-20"
-        ],
+        "stage": "peaking",
+        "verdict": "ride-fast",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-10-28",
+            "rank": 8
+          },
+          {
+            "date": "2026-12-07",
+            "rank": 7
+          },
+          {
+            "date": "2026-12-23",
             "rank": 8
           }
         ]
       },
       {
-        "key": "gtrend:مشروب",
-        "label": "مشروب",
+        "key": "gtrend:السبائك الذهبية",
+        "label": "السبائك الذهبية",
         "rank": 9,
-        "views": 100,
+        "views": 500,
         "posts": null,
-        "approxTraffic": "100+",
-        "pubDate": "Tue, 22 Dec 2026 02:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQchSPGQokQicCWtINY1LfNv3aUWQoLkmddWGYD4E2la0B0v6Mwf4WHK5rj0fk",
+        "approxTraffic": "500+",
+        "pubDate": "Wed, 23 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQn22WKq7hQT_pVWcNmCMBZL7Ba30f2f88N3cA8JiENvonocbMbpH30_Fdn3MY",
         "why": [
           {
-            "title": "الصحة توضح قائمة أطعمة تمنح الجسم الدفء وتعزز المناعة خلال الشتاء",
-            "url": "https://www.youm7.com/7658584",
+            "title": "أسعار الذهب اليوم الأربعاء 23 ديسمبر ترتفع 10جنيهات.. عيار 21 يسجل 5650 جنيها",
+            "url": "https://www.youm7.com/story/2026/12/23/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-23-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-10%D8%AC%D9%86%D9%8A%D9%87%D8%A7%D8%AA-%D8%B9%D9%8A%D8%A7%D8%B1-21/7665747",
             "source": "اليوم السابع"
           },
           {
-            "title": "من فيتامين «د» إلى الزنك.. كيف تحمي جسمك من نقص المغذيات في الشتاء؟",
-            "url": "https://www.okaz.com.sa/variety/na/2281778",
-            "source": "عكاظ"
+            "title": "سعر الذهب في مصر يرتد بعد خسائر يومين.. ما التفاصيل؟",
+            "url": "https://www.youm7.com/story/2026/12/23/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B1%D8%AA%D8%AF-%D8%A8%D8%B9%D8%AF-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D9%8A%D9%88%D9%85%D9%8A%D9%86-%D9%85%D8%A7-%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/7665955",
+            "source": "اليوم السابع"
           },
           {
-            "title": "البرتقال واليوسفي في الشتاء.. فوائد مهمة للمناعة وأخطاء شائعة يجب تجنبها",
-            "url": "https://www.elwatannews.com/news/details/8420930",
-            "source": "الوطن"
+            "title": "سعر الذهب اليوم الأربعاء 23- 12- 2026 في مصر صباحًا",
+            "url": "https://gate.ahram.org.eg/News/6038145.aspx",
+            "source": "بوابة الأهرام"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -1103,42 +994,42 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 9
           }
         ]
       },
       {
-        "key": "gtrend:جنيه مصري",
-        "label": "جنيه مصري",
+        "key": "gtrend:مهند لاشين",
+        "label": "مهند لاشين",
         "rank": 10,
-        "views": 500,
+        "views": 200,
         "posts": null,
-        "approxTraffic": "500+",
-        "pubDate": "Tue, 22 Dec 2026 02:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaqkt3bKhthw9sdvGiwRNyiJ45h5sksfhtCDTo3nkD0QDq0GLjrXc0cgwKLhM",
+        "approxTraffic": "200+",
+        "pubDate": "Tue, 22 Dec 2026 23:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY6nLcAOHBC_sl4b75yrDJ3GAB_QwmrxNswytbAd1z0uMPex1A7J2joOfUQJg",
         "why": [
           {
-            "title": "تراجع سعر الدولار مقابل الجنيه خلال منتصف تعاملات اليوم الثلاثاء",
-            "url": "https://www.youm7.com/story/2026/12/22/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1/7664494",
+            "title": "خالد الغندور: مهند لاشين يغيب عن مران بيراميدز بسبب آلام الظهر",
+            "url": "https://www.elbalad.news/7227435",
+            "source": "صدى البلد"
+          },
+          {
+            "title": "6 غيابات تضرب بيراميدز أمام سموحة فى الدورى.. وعودة 3 لاعبين",
+            "url": "https://www.youm7.com/story/2026/12/23/6-%D8%BA%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%A3%D9%85%D8%A7%D9%85-%D8%B3%D9%85%D9%88%D8%AD%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%89-%D9%88%D8%B9%D9%88%D8%AF%D8%A9-3/7665718",
             "source": "اليوم السابع"
           },
           {
-            "title": "استقرار أسعار العملات العربية في بداية تعاملات اليوم 22 ديسمبر 2026",
-            "url": "https://akhbarelyom.com/news/newdetails/4926944/1/%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA",
-            "source": "بوابة أخبار اليوم الإلكترونية"
-          },
-          {
-            "title": "هل تحرك الدولار أمام الجنيه في البنوك بداية تعاملات اليوم 22-12-2026؟",
-            "url": "https://almalnews.com/2155526/%D9%87%D9%84-%D8%AA%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83/",
-            "source": "جريدة المال"
+            "title": "موكوينا يعلن قائمة بيراميدز لمواجهة سموحة في الدوري",
+            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=22122026&id=1cf18f03-6dae-4bcb-bf81-e973e7af102b",
+            "source": "بوابة الشروق"
           }
         ],
         "isRTL": true,
         "source": "google-trends",
         "commercialSafe": true,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -1165,7 +1056,7 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 10
           }
         ]
@@ -1191,8 +1082,8 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-19",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 34,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 35,
         "rankPrev": 1,
         "rankDelta": 0,
         "rank7dAgo": 1,
@@ -1215,10 +1106,6 @@
         "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-07",
-            "rank": 2
-          },
-          {
             "date": "2026-12-08",
             "rank": 2
           },
@@ -1268,6 +1155,10 @@
           },
           {
             "date": "2026-12-22",
+            "rank": 1
+          },
+          {
+            "date": "2026-12-23",
             "rank": 1
           }
         ]
@@ -1289,16 +1180,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-29",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 24,
-        "rankPrev": 3,
-        "rankDelta": 1,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 25,
+        "rankPrev": 2,
+        "rankDelta": 0,
         "rank7dAgo": 2,
         "rankDelta7d": 0,
         "velocity3d": 0.33,
-        "acceleration": 0.66,
+        "acceleration": 0,
         "peakRank": 1,
-        "daysSincePeak": 14,
+        "daysSincePeak": 15,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -1312,10 +1203,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 1
-          },
           {
             "date": "2026-12-08",
             "rank": 1
@@ -1367,6 +1254,10 @@
           {
             "date": "2026-12-22",
             "rank": 2
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 2
           }
         ]
       },
@@ -1387,16 +1278,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-12-17",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 6,
-        "rankPrev": 2,
-        "rankDelta": -1,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 7,
+        "rankPrev": 3,
+        "rankDelta": 0,
         "rank7dAgo": 12,
         "rankDelta7d": 9,
         "velocity3d": -0.33,
-        "acceleration": -1,
+        "acceleration": 0,
         "peakRank": 2,
-        "daysSincePeak": 1,
+        "daysSincePeak": 2,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -1433,104 +1324,10 @@
           {
             "date": "2026-12-22",
             "rank": 3
-          }
-        ]
-      },
-      {
-        "key": "apple:6795519311",
-        "id": "6795519311",
-        "label": "اخوك جايبها م الصفر",
-        "artist": "Hamo El Morshedy",
-        "rank": 4,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-07-28",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/19/10/f81910e9-0e0a-5d77-fda2-9b80571cf162/6221216981868_Artwork.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D8%A7%D8%AE%D9%88%D9%83-%D8%AC%D8%A7%D9%8A%D8%A8%D9%87%D8%A7-%D9%85-%D8%A7%D9%84%D8%B5%D9%81%D8%B1/6795519308?i=6795519311",
-        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
-        "daysSinceRelease": 148,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 4,
-        "rankDelta": 0,
-        "rank7dAgo": 4,
-        "rankDelta7d": 0,
-        "velocity3d": 0,
-        "acceleration": 0.33,
-        "peakRank": 2,
-        "daysSincePeak": 19,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "peaking",
-        "verdict": "ride-fast",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 4
           },
           {
-            "date": "2026-12-08",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-10",
+            "date": "2026-12-23",
             "rank": 3
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 4
           }
         ]
       },
@@ -1539,7 +1336,7 @@
         "id": "6793679161",
         "label": "Shoft Kalam",
         "artist": "Marwan Pablo, Lege-Cy & HatemBas",
-        "rank": 5,
+        "rank": 4,
         "views": null,
         "posts": null,
         "releaseDate": "2026-07-22",
@@ -1550,17 +1347,17 @@
         "daysSinceRelease": 154,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 6,
+        "rankPrev": 5,
         "rankDelta": 1,
         "rank7dAgo": 5,
-        "rankDelta7d": 0,
+        "rankDelta7d": 1,
         "velocity3d": 0.67,
-        "acceleration": 0.34,
+        "acceleration": 0,
         "peakRank": 3,
-        "daysSincePeak": 19,
+        "daysSincePeak": 20,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -1574,10 +1371,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 5
-          },
           {
             "date": "2026-12-08",
             "rank": 5
@@ -1629,6 +1422,206 @@
           {
             "date": "2026-12-22",
             "rank": 5
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "key": "apple:6795519311",
+        "id": "6795519311",
+        "label": "اخوك جايبها م الصفر",
+        "artist": "Hamo El Morshedy",
+        "rank": 5,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-07-28",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/19/10/f81910e9-0e0a-5d77-fda2-9b80571cf162/6221216981868_Artwork.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D8%A7%D8%AE%D9%88%D9%83-%D8%AC%D8%A7%D9%8A%D8%A8%D9%87%D8%A7-%D9%85-%D8%A7%D9%84%D8%B5%D9%81%D8%B1/6795519308?i=6795519311",
+        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
+        "daysSinceRelease": 148,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 4,
+        "rankDelta": -1,
+        "rank7dAgo": 4,
+        "rankDelta7d": -1,
+        "velocity3d": -0.33,
+        "acceleration": -0.33,
+        "peakRank": 2,
+        "daysSincePeak": 20,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "peaking",
+        "verdict": "ride-fast",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 5
+          }
+        ]
+      },
+      {
+        "key": "apple:6824513072",
+        "id": "6824513072",
+        "label": "طب دا كلام ياطيري",
+        "artist": "Hamo El Morshedy",
+        "rank": 6,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-10-17",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/0b/68/db0b68bd-e1a6-5396-404d-ff3cd4fd3dc1/cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D8%B7%D8%A8-%D8%AF%D8%A7-%D9%83%D9%84%D8%A7%D9%85-%D9%8A%D8%A7%D8%B7%D9%8A%D8%B1%D9%8A/6824513062?i=6824513072",
+        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
+        "daysSinceRelease": 67,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-10",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 44,
+        "rankPrev": 7,
+        "rankDelta": 1,
+        "rank7dAgo": 3,
+        "rankDelta7d": -3,
+        "velocity3d": -0.33,
+        "acceleration": 0.34,
+        "peakRank": 1,
+        "daysSincePeak": 20,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "peaking",
+        "verdict": "ride-fast",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 3
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 4
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 5
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 5
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 5
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 5
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 7
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 6
           }
         ]
       },
@@ -1637,7 +1630,7 @@
         "id": "6839264773",
         "label": "HARAMY",
         "artist": "ZIAD ZAZA",
-        "rank": 6,
+        "rank": 7,
         "views": null,
         "posts": null,
         "releaseDate": "2026-11-26",
@@ -1649,16 +1642,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-12-04",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 19,
-        "rankPrev": 7,
-        "rankDelta": 1,
-        "rank7dAgo": 18,
-        "rankDelta7d": 12,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 20,
+        "rankPrev": 6,
+        "rankDelta": -1,
+        "rank7dAgo": 16,
+        "rankDelta7d": 9,
         "velocity3d": 0.67,
         "acceleration": 0,
         "peakRank": 6,
-        "daysSincePeak": 0,
+        "daysSincePeak": 1,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -1666,16 +1659,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "rising",
+        "stage": "peaking",
         "verdict": "ride-fast",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 25
-          },
           {
             "date": "2026-12-08",
             "rank": 24
@@ -1727,103 +1716,9 @@
           {
             "date": "2026-12-22",
             "rank": 6
-          }
-        ]
-      },
-      {
-        "key": "apple:6824513072",
-        "id": "6824513072",
-        "label": "طب دا كلام ياطيري",
-        "artist": "Hamo El Morshedy",
-        "rank": 7,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-10-17",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/0b/68/db0b68bd-e1a6-5396-404d-ff3cd4fd3dc1/cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D8%B7%D8%A8-%D8%AF%D8%A7-%D9%83%D9%84%D8%A7%D9%85-%D9%8A%D8%A7%D8%B7%D9%8A%D8%B1%D9%8A/6824513062?i=6824513072",
-        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
-        "daysSinceRelease": 67,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-10",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 43,
-        "rankPrev": 5,
-        "rankDelta": -2,
-        "rank7dAgo": 3,
-        "rankDelta7d": -4,
-        "velocity3d": -0.67,
-        "acceleration": -0.67,
-        "peakRank": 1,
-        "daysSincePeak": 19,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "peaking",
-        "verdict": "ride-fast",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 3
           },
           {
-            "date": "2026-12-08",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 3
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 4
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 5
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 5
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 5
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 5
-          },
-          {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 7
           }
         ]
@@ -1844,17 +1739,17 @@
         "daysSinceRelease": 156,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
         "rankPrev": 8,
         "rankDelta": 0,
         "rank7dAgo": 6,
         "rankDelta7d": -2,
-        "velocity3d": -0.67,
-        "acceleration": 0,
+        "velocity3d": -0.33,
+        "acceleration": 0.34,
         "peakRank": 5,
-        "daysSincePeak": 5,
+        "daysSincePeak": 6,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -1868,10 +1763,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 8
-          },
           {
             "date": "2026-12-08",
             "rank": 6
@@ -1922,6 +1813,10 @@
           },
           {
             "date": "2026-12-22",
+            "rank": 8
+          },
+          {
+            "date": "2026-12-23",
             "rank": 8
           }
         ]
@@ -1943,16 +1838,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-30",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 23,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 24,
         "rankPrev": 9,
         "rankDelta": 0,
         "rank7dAgo": 9,
         "rankDelta7d": 0,
-        "velocity3d": 0,
-        "acceleration": 0.33,
+        "velocity3d": -0.33,
+        "acceleration": -0.33,
         "peakRank": 7,
-        "daysSincePeak": 5,
+        "daysSincePeak": 6,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -1966,10 +1861,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 15
-          },
           {
             "date": "2026-12-08",
             "rank": 13
@@ -2020,6 +1911,10 @@
           },
           {
             "date": "2026-12-22",
+            "rank": 9
+          },
+          {
+            "date": "2026-12-23",
             "rank": 9
           }
         ]
@@ -2041,16 +1936,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-13",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 40,
-        "rankPrev": 11,
-        "rankDelta": 1,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 41,
+        "rankPrev": 10,
+        "rankDelta": 0,
         "rank7dAgo": 8,
         "rankDelta7d": -2,
         "velocity3d": 0.33,
-        "acceleration": 0.33,
+        "acceleration": 0,
         "peakRank": 7,
-        "daysSincePeak": 13,
+        "daysSincePeak": 14,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2064,10 +1959,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 9
-          },
           {
             "date": "2026-12-08",
             "rank": 7
@@ -2119,6 +2010,10 @@
           {
             "date": "2026-12-22",
             "rank": 10
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 10
           }
         ]
       },
@@ -2138,17 +2033,17 @@
         "daysSinceRelease": 106,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 10,
-        "rankDelta": -1,
+        "rankPrev": 11,
+        "rankDelta": 0,
         "rank7dAgo": 7,
         "rankDelta7d": -4,
         "velocity3d": -0.33,
-        "acceleration": -0.33,
+        "acceleration": 0,
         "peakRank": 5,
-        "daysSincePeak": 33,
+        "daysSincePeak": 34,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2162,10 +2057,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 7
-          },
           {
             "date": "2026-12-08",
             "rank": 9
@@ -2217,6 +2108,10 @@
           {
             "date": "2026-12-22",
             "rank": 11
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 11
           }
         ]
       },
@@ -2236,17 +2131,17 @@
         "daysSinceRelease": 488,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
         "rankPrev": 12,
         "rankDelta": 0,
-        "rank7dAgo": 13,
-        "rankDelta7d": 1,
+        "rank7dAgo": 12,
+        "rankDelta7d": 0,
         "velocity3d": 0,
-        "acceleration": -1,
+        "acceleration": 0,
         "peakRank": 10,
-        "daysSincePeak": 15,
+        "daysSincePeak": 16,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2265,10 +2160,6 @@
         ],
         "sparkline": [
           {
-            "date": "2026-12-07",
-            "rank": 10
-          },
-          {
             "date": "2026-12-08",
             "rank": 12
           },
@@ -2319,6 +2210,108 @@
           {
             "date": "2026-12-22",
             "rank": 12
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 12
+          }
+        ]
+      },
+      {
+        "key": "apple:6822434904",
+        "id": "6822434904",
+        "label": "El Hazz",
+        "artist": "Wegz",
+        "rank": 13,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-10-19",
+        "genre": "Pop",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/f0/ec/33f0ece3-d007-4cdd-03b7-de6dfaa1442b/199806680476.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/el-hazz/6822433775?i=6822434904",
+        "artistUrl": "https://music.apple.com/eg/artist/wegz/1451910317",
+        "daysSinceRelease": 65,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 17,
+        "rankDelta": 4,
+        "rank7dAgo": 10,
+        "rankDelta7d": -3,
+        "velocity3d": 0.33,
+        "acceleration": 1,
+        "peakRank": 1,
+        "daysSincePeak": 43,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "plateau",
+        "verdict": "monitor",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 10
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 11
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 10
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 10
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 10
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 10
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 12
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 14
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 16
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 15
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 14
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 13
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 17
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 13
           }
         ]
       },
@@ -2327,7 +2320,7 @@
         "id": "6792757014",
         "label": "Merayt El Hob",
         "artist": "Tamer Ashour",
-        "rank": 13,
+        "rank": 14,
         "views": null,
         "posts": null,
         "releaseDate": "2026-07-20",
@@ -2338,17 +2331,17 @@
         "daysSinceRelease": 156,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 14,
-        "rankDelta": 1,
+        "rankPrev": 13,
+        "rankDelta": -1,
         "rank7dAgo": 14,
-        "rankDelta7d": 1,
-        "velocity3d": 1,
-        "acceleration": 1.67,
+        "rankDelta7d": 0,
+        "velocity3d": 0.67,
+        "acceleration": -0.33,
         "peakRank": 10,
-        "daysSincePeak": 6,
+        "daysSincePeak": 7,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2362,10 +2355,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 13
-          },
           {
             "date": "2026-12-08",
             "rank": 14
@@ -2417,6 +2406,10 @@
           {
             "date": "2026-12-22",
             "rank": 13
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 14
           }
         ]
       },
@@ -2425,7 +2418,7 @@
         "id": "6815268303",
         "label": "SUPREME",
         "artist": "Afroto & Hamo El Morshedy",
-        "rank": 14,
+        "rank": 15,
         "views": null,
         "posts": null,
         "releaseDate": "2026-09-24",
@@ -2436,17 +2429,17 @@
         "daysSinceRelease": 90,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 15,
-        "rankDelta": 1,
-        "rank7dAgo": 12,
-        "rankDelta7d": -2,
-        "velocity3d": -0.33,
-        "acceleration": 0,
+        "rankPrev": 14,
+        "rankDelta": -1,
+        "rank7dAgo": 11,
+        "rankDelta7d": -4,
+        "velocity3d": -0.67,
+        "acceleration": -0.34,
         "peakRank": 4,
-        "daysSincePeak": 45,
+        "daysSincePeak": 46,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2460,10 +2453,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 12
-          },
           {
             "date": "2026-12-08",
             "rank": 11
@@ -2515,6 +2504,10 @@
           {
             "date": "2026-12-22",
             "rank": 14
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 15
           }
         ]
       },
@@ -2523,7 +2516,7 @@
         "id": "582048008",
         "label": "Khalik Maaya",
         "artist": "Amr Diab",
-        "rank": 15,
+        "rank": 16,
         "views": null,
         "posts": null,
         "releaseDate": "2005-05-03",
@@ -2534,17 +2527,17 @@
         "daysSinceRelease": 7904,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 16,
-        "rankDelta": 1,
-        "rank7dAgo": 19,
-        "rankDelta7d": 4,
-        "velocity3d": 0.67,
-        "acceleration": 0.34,
+        "rankPrev": 15,
+        "rankDelta": -1,
+        "rank7dAgo": 18,
+        "rankDelta7d": 2,
+        "velocity3d": 0.33,
+        "acceleration": -0.34,
         "peakRank": 15,
-        "daysSincePeak": 0,
+        "daysSincePeak": 1,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2558,10 +2551,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 18
-          },
           {
             "date": "2026-12-08",
             "rank": 17
@@ -2613,6 +2602,10 @@
           {
             "date": "2026-12-22",
             "rank": 15
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 16
           }
         ]
       },
@@ -2621,7 +2614,7 @@
         "id": "6799391413",
         "label": "اركب الدبابه",
         "artist": "Hamo El Morshedy",
-        "rank": 16,
+        "rank": 17,
         "views": null,
         "posts": null,
         "releaseDate": "2026-08-08",
@@ -2632,17 +2625,17 @@
         "daysSinceRelease": 137,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 17,
-        "rankDelta": 1,
-        "rank7dAgo": 11,
-        "rankDelta7d": -5,
+        "rankPrev": 16,
+        "rankDelta": -1,
+        "rank7dAgo": 13,
+        "rankDelta7d": -4,
         "velocity3d": -0.67,
-        "acceleration": 0.66,
+        "acceleration": 0,
         "peakRank": 7,
-        "daysSincePeak": 45,
+        "daysSincePeak": 46,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2656,10 +2649,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 16
-          },
           {
             "date": "2026-12-08",
             "rank": 16
@@ -2711,103 +2700,9 @@
           {
             "date": "2026-12-22",
             "rank": 16
-          }
-        ]
-      },
-      {
-        "key": "apple:6822434904",
-        "id": "6822434904",
-        "label": "El Hazz",
-        "artist": "Wegz",
-        "rank": 17,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-10-19",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/f0/ec/33f0ece3-d007-4cdd-03b7-de6dfaa1442b/199806680476.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/el-hazz/6822433775?i=6822434904",
-        "artistUrl": "https://music.apple.com/eg/artist/wegz/1451910317",
-        "daysSinceRelease": 65,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 13,
-        "rankDelta": -4,
-        "rank7dAgo": 10,
-        "rankDelta7d": -7,
-        "velocity3d": -0.67,
-        "acceleration": -1.67,
-        "peakRank": 1,
-        "daysSincePeak": 42,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 11
           },
           {
-            "date": "2026-12-08",
-            "rank": 10
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 11
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 10
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 10
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 10
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 10
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 12
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 14
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 16
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 15
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 14
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 13
-          },
-          {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 17
           }
         ]
@@ -2828,17 +2723,17 @@
         "daysSinceRelease": 139,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
         "rankPrev": 18,
         "rankDelta": 0,
-        "rank7dAgo": 15,
-        "rankDelta7d": -3,
+        "rank7dAgo": 17,
+        "rankDelta7d": -1,
         "velocity3d": 0,
         "acceleration": 0,
         "peakRank": 9,
-        "daysSincePeak": 30,
+        "daysSincePeak": 31,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2852,10 +2747,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 17
-          },
           {
             "date": "2026-12-08",
             "rank": 18
@@ -2907,6 +2798,62 @@
           {
             "date": "2026-12-22",
             "rank": 18
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 18
+          }
+        ]
+      },
+      {
+        "key": "apple:282123303",
+        "id": "282123303",
+        "label": "Yunis",
+        "artist": "Mohamed Mounir",
+        "rank": 19,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2008-06-02",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/d7/c2/acd7c260-2f64-1f52-61d4-9f6cb80ae4e9/dj.knehddmt.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/yunis/282123291?i=282123303",
+        "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
+        "daysSinceRelease": 6778,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 2,
+        "rankPrev": 27,
+        "rankDelta": 8,
+        "rank7dAgo": null,
+        "rankDelta7d": null,
+        "velocity3d": 8,
+        "acceleration": null,
+        "peakRank": 19,
+        "daysSincePeak": 0,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "emerging",
+        "verdict": "act-now",
+        "runwayDays": 14,
+        "isNew": false,
+        "alerts": [
+          "fast-entry-top-20"
+        ],
+        "sparkline": [
+          {
+            "date": "2026-12-22",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 19
           }
         ]
       },
@@ -2915,7 +2862,7 @@
         "id": "1867566024",
         "label": "Seneen",
         "artist": "TUL8TE",
-        "rank": 19,
+        "rank": 20,
         "views": null,
         "posts": null,
         "releaseDate": "2026-01-11",
@@ -2926,17 +2873,17 @@
         "daysSinceRelease": 346,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 20,
-        "rankDelta": 1,
-        "rank7dAgo": 28,
-        "rankDelta7d": 9,
-        "velocity3d": 2,
-        "acceleration": 0.67,
+        "rankPrev": 19,
+        "rankDelta": -1,
+        "rank7dAgo": 30,
+        "rankDelta7d": 10,
+        "velocity3d": 1,
+        "acceleration": -1,
         "peakRank": 19,
-        "daysSincePeak": 0,
+        "daysSincePeak": 1,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -2944,16 +2891,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "rising",
-        "verdict": "act-now",
+        "stage": "plateau",
+        "verdict": "monitor",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 19
-          },
           {
             "date": "2026-12-08",
             "rank": 21
@@ -3005,6 +2948,62 @@
           {
             "date": "2026-12-22",
             "rank": 19
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 20
+          }
+        ]
+      },
+      {
+        "key": "apple:1821737515",
+        "id": "1821737515",
+        "label": "Shababeek",
+        "artist": "Mohamed Mounir",
+        "rank": 21,
+        "views": null,
+        "posts": null,
+        "releaseDate": "1981-01-01",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/a7/50/61a7500b-3372-9fe8-4f55-2584e4a31602/cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/shababeek/1821737042?i=1821737515",
+        "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
+        "daysSinceRelease": 16792,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-12-22",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 2,
+        "rankPrev": 38,
+        "rankDelta": 17,
+        "rank7dAgo": null,
+        "rankDelta7d": null,
+        "velocity3d": 17,
+        "acceleration": null,
+        "peakRank": 21,
+        "daysSincePeak": 0,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "emerging",
+        "verdict": "act-now",
+        "runwayDays": 14,
+        "isNew": false,
+        "alerts": [
+          "jumped-17-places"
+        ],
+        "sparkline": [
+          {
+            "date": "2026-12-22",
+            "rank": 38
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 21
           }
         ]
       },
@@ -3013,7 +3012,7 @@
         "id": "6815736795",
         "label": "AMARA",
         "artist": "Lege-Cy & POLYYY",
-        "rank": 20,
+        "rank": 22,
         "views": null,
         "posts": null,
         "releaseDate": "2026-09-24",
@@ -3025,16 +3024,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-25",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 28,
-        "rankPrev": 19,
-        "rankDelta": -1,
-        "rank7dAgo": 16,
-        "rankDelta7d": -4,
-        "velocity3d": 1,
-        "acceleration": 0.67,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 29,
+        "rankPrev": 20,
+        "rankDelta": -2,
+        "rank7dAgo": 15,
+        "rankDelta7d": -7,
+        "velocity3d": 0,
+        "acceleration": -1,
         "peakRank": 6,
-        "daysSincePeak": 15,
+        "daysSincePeak": 16,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3048,10 +3047,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 6
-          },
           {
             "date": "2026-12-08",
             "rank": 8
@@ -3103,201 +3098,9 @@
           {
             "date": "2026-12-22",
             "rank": 20
-          }
-        ]
-      },
-      {
-        "key": "apple:6809517923",
-        "id": "6809517923",
-        "label": "لاعبت الكبار",
-        "artist": "Hamo El Morshedy",
-        "rank": 21,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-09-07",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/7f/24/8d7f245f-589b-2b70-a23e-4fc3c6a66d66/cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D9%84%D8%A7%D8%B9%D8%A8%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1/6809517915?i=6809517923",
-        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
-        "daysSinceRelease": 107,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 22,
-        "rankDelta": 1,
-        "rank7dAgo": 26,
-        "rankDelta7d": 5,
-        "velocity3d": 0,
-        "acceleration": 1,
-        "peakRank": 10,
-        "daysSincePeak": 45,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 28
           },
           {
-            "date": "2026-12-08",
-            "rank": 25
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 23
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 24
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 24
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 25
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 21
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 19
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 21
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 20
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 22
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 21
-          }
-        ]
-      },
-      {
-        "key": "apple:1833232274",
-        "id": "1833232274",
-        "label": "Kelma",
-        "artist": "Ramy Sabry",
-        "rank": 22,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2008-11-03",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/86/6b/d6866b86-9c68-5488-ea5b-b406ce47ebfb/689860602922_cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/kelma/1833232028?i=1833232274",
-        "artistUrl": "https://music.apple.com/eg/artist/ramy-sabry/303753612",
-        "daysSinceRelease": 6624,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 24,
-        "rankDelta": 2,
-        "rank7dAgo": 22,
-        "rankDelta7d": 0,
-        "velocity3d": 1.33,
-        "acceleration": 1.66,
-        "peakRank": 8,
-        "daysSincePeak": 33,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 20
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 19
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 20
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 21
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 25
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 22
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 24
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 27
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 22
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 23
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 27
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 24
-          },
-          {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 22
           }
         ]
@@ -3318,17 +3121,17 @@
         "daysSinceRelease": 189,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 21,
-        "rankDelta": -2,
-        "rank7dAgo": 20,
-        "rankDelta7d": -3,
-        "velocity3d": -1,
-        "acceleration": -1,
+        "rankPrev": 23,
+        "rankDelta": 0,
+        "rank7dAgo": 19,
+        "rankDelta7d": -4,
+        "velocity3d": -1.33,
+        "acceleration": -0.33,
         "peakRank": 17,
-        "daysSincePeak": 38,
+        "daysSincePeak": 39,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3342,10 +3145,6 @@
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 23
-          },
           {
             "date": "2026-12-08",
             "rank": 20
@@ -3396,6 +3195,10 @@
           },
           {
             "date": "2026-12-22",
+            "rank": 23
+          },
+          {
+            "date": "2026-12-23",
             "rank": 23
           }
         ]
@@ -3417,16 +3220,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-19",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 34,
-        "rankPrev": 27,
-        "rankDelta": 3,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 35,
+        "rankPrev": 24,
+        "rankDelta": 0,
         "rank7dAgo": 21,
         "rankDelta7d": -3,
-        "velocity3d": 2,
-        "acceleration": 2,
+        "velocity3d": 0.67,
+        "acceleration": -1.33,
         "peakRank": 1,
-        "daysSincePeak": 28,
+        "daysSincePeak": 29,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3434,16 +3237,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "rising",
-        "verdict": "act-now",
+        "stage": "plateau",
+        "verdict": "monitor",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 14
-          },
           {
             "date": "2026-12-08",
             "rank": 15
@@ -3495,36 +3294,40 @@
           {
             "date": "2026-12-22",
             "rank": 24
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 24
           }
         ]
       },
       {
-        "key": "apple:6843804412",
-        "id": "6843804412",
-        "label": "AMARA (Live)",
-        "artist": "Lege-Cy",
+        "key": "apple:6797577235",
+        "id": "6797577235",
+        "label": "Wala Ash Wala Kan",
+        "artist": "TUL8TE",
         "rank": 25,
         "views": null,
         "posts": null,
-        "releaseDate": "2026-12-06",
-        "genre": "Hip-Hop/Rap",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/11/a3/cc11a3f8-5a24-c29c-6846-942cbd6e09fc/6221217079779_Artwork.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/amara-live/6843804387?i=6843804412",
-        "artistUrl": "https://music.apple.com/eg/artist/lege-cy/1476427706",
-        "daysSinceRelease": 17,
+        "releaseDate": "2026-08-06",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/wala-ash-wala-kan/6797576792?i=6797577235",
+        "artistUrl": "https://music.apple.com/eg/artist/tul8te/1637337830",
+        "daysSinceRelease": 139,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-12-09",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 14,
-        "rankPrev": 26,
-        "rankDelta": 1,
-        "rank7dAgo": 17,
-        "rankDelta7d": -8,
-        "velocity3d": -0.33,
-        "acceleration": 1,
-        "peakRank": 16,
-        "daysSincePeak": 10,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 30,
+        "rankDelta": 5,
+        "rank7dAgo": 27,
+        "rankDelta7d": 2,
+        "velocity3d": 2,
+        "acceleration": 1.33,
+        "peakRank": 15,
+        "daysSincePeak": 45,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3532,58 +3335,66 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 2,
+        "stage": "rising",
+        "verdict": "act-now",
+        "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-09",
-            "rank": 21
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 19
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 16
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 17
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 20
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 19
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 20
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 22
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 24
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 25
-          },
-          {
-            "date": "2026-12-21",
+            "date": "2026-12-08",
             "rank": 26
           },
           {
+            "date": "2026-12-09",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 25
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 29
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 25
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 32
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 28
+          },
+          {
             "date": "2026-12-22",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-23",
             "rank": 25
           }
         ]
@@ -3604,17 +3415,17 @@
         "daysSinceRelease": 170,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 25,
-        "rankDelta": -1,
-        "rank7dAgo": 24,
-        "rankDelta7d": -2,
-        "velocity3d": -1.33,
-        "acceleration": -1.33,
+        "rankPrev": 26,
+        "rankDelta": 0,
+        "rank7dAgo": 26,
+        "rankDelta7d": 0,
+        "velocity3d": -0.67,
+        "acceleration": 0.66,
         "peakRank": 14,
-        "daysSincePeak": 36,
+        "daysSincePeak": 37,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3629,10 +3440,6 @@
         "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-07",
-            "rank": 24
-          },
-          {
             "date": "2026-12-08",
             "rank": 22
           },
@@ -3683,35 +3490,137 @@
           {
             "date": "2026-12-22",
             "rank": 26
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 26
           }
         ]
       },
       {
-        "key": "apple:282123303",
-        "id": "282123303",
-        "label": "Yunis",
-        "artist": "Mohamed Mounir",
+        "key": "apple:1833232274",
+        "id": "1833232274",
+        "label": "Kelma",
+        "artist": "Ramy Sabry",
         "rank": 27,
         "views": null,
         "posts": null,
-        "releaseDate": "2008-06-02",
+        "releaseDate": "2008-11-03",
         "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ac/d7/c2/acd7c260-2f64-1f52-61d4-9f6cb80ae4e9/dj.knehddmt.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/yunis/282123291?i=282123303",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/86/6b/d6866b86-9c68-5488-ea5b-b406ce47ebfb/689860602922_cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/kelma/1833232028?i=1833232274",
+        "artistUrl": "https://music.apple.com/eg/artist/ramy-sabry/303753612",
+        "daysSinceRelease": 6624,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 22,
+        "rankDelta": -5,
+        "rank7dAgo": 24,
+        "rankDelta7d": -3,
+        "velocity3d": 0,
+        "acceleration": -1.33,
+        "peakRank": 8,
+        "daysSincePeak": 34,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "plateau",
+        "verdict": "monitor",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 19
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 20
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 21
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 25
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 22
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 24
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 22
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 23
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 24
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 22
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 27
+          }
+        ]
+      },
+      {
+        "key": "apple:557566899",
+        "id": "557566899",
+        "label": "Beteb3ediny",
+        "artist": "Mohamed Mounir",
+        "rank": 28,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2000-01-09",
+        "genre": "Pop",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/18/15/8b181516-d1ab-2737-c594-b12c068730f9/2001_Mohammed_Mounir_-_Ana_2alby_Masaken_Sha3beya.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/beteb3ediny/557566897?i=557566899",
         "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
-        "daysSinceRelease": 6778,
+        "daysSinceRelease": 9845,
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 1,
-        "rankPrev": null,
-        "rankDelta": null,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 2,
+        "rankPrev": 50,
+        "rankDelta": 22,
         "rank7dAgo": null,
         "rankDelta7d": null,
-        "velocity3d": 0,
+        "velocity3d": 22,
         "acceleration": null,
-        "peakRank": 27,
+        "peakRank": 28,
         "daysSincePeak": 0,
         "viewsDelta": null,
         "viewsGrowthPct": null,
@@ -3722,45 +3631,49 @@
         "verticals": [],
         "stage": "emerging",
         "verdict": "act-now",
-        "runwayDays": 15,
-        "isNew": true,
+        "runwayDays": 14,
+        "isNew": false,
         "alerts": [
-          "new-entry"
+          "jumped-22-places"
         ],
         "sparkline": [
           {
             "date": "2026-12-22",
-            "rank": 27
+            "rank": 50
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 28
           }
         ]
       },
       {
-        "key": "apple:6835959539",
-        "id": "6835959539",
-        "label": "يا حبيبنا | ريدبُل مزيكا صالونات",
-        "artist": "Red Bull Sika, Hakim, Houda & Ahmed Tarek Yehia",
-        "rank": 28,
+        "key": "apple:6809517923",
+        "id": "6809517923",
+        "label": "لاعبت الكبار",
+        "artist": "Hamo El Morshedy",
+        "rank": 29,
         "views": null,
         "posts": null,
-        "releaseDate": "2026-08-20",
+        "releaseDate": "2026-09-07",
         "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/ee/7f/e9ee7f37-487b-6d8b-f88f-fc2cecf22431/759009835259.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D9%8A%D8%A7-%D8%AD%D8%A8%D9%8A%D8%A8%D9%86%D8%A7-%D8%B1%D9%8A%D8%AF%D8%A8-%D9%84-%D9%85%D8%B2%D9%8A%D9%83%D8%A7-%D8%B5%D8%A7%D9%84%D9%88%D9%86%D8%A7%D8%AA/6835959538?i=6835959539",
-        "artistUrl": "https://music.apple.com/eg/artist/red-bull-sika/1852788092",
-        "daysSinceRelease": 125,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/7f/24/8d7f245f-589b-2b70-a23e-4fc3c6a66d66/cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D9%84%D8%A7%D8%B9%D8%A8%D8%AA-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1/6809517915?i=6809517923",
+        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
+        "daysSinceRelease": 107,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-27",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 26,
-        "rankPrev": 23,
-        "rankDelta": -5,
-        "rank7dAgo": 23,
-        "rankDelta7d": -5,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 21,
+        "rankDelta": -8,
+        "rank7dAgo": 25,
+        "rankDelta7d": -4,
         "velocity3d": -3,
-        "acceleration": -4,
-        "peakRank": 18,
-        "daysSincePeak": 17,
+        "acceleration": -3,
+        "peakRank": 10,
+        "daysSincePeak": 46,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3775,60 +3688,60 @@
         "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-07",
-            "rank": 22
-          },
-          {
             "date": "2026-12-08",
-            "rank": 23
+            "rank": 25
           },
           {
             "date": "2026-12-09",
-            "rank": 27
+            "rank": 23
           },
           {
             "date": "2026-12-10",
-            "rank": 27
+            "rank": 24
           },
           {
             "date": "2026-12-12",
-            "rank": 20
+            "rank": 24
           },
           {
             "date": "2026-12-13",
-            "rank": 23
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 29
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 32
-          },
-          {
-            "date": "2026-12-18",
             "rank": 26
           },
           {
-            "date": "2026-12-19",
-            "rank": 19
+            "date": "2026-12-15",
+            "rank": 25
           },
           {
-            "date": "2026-12-20",
+            "date": "2026-12-16",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-17",
             "rank": 21
           },
           {
+            "date": "2026-12-18",
+            "rank": 19
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 21
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 20
+          },
+          {
             "date": "2026-12-21",
-            "rank": 23
+            "rank": 22
           },
           {
             "date": "2026-12-22",
-            "rank": 28
+            "rank": 21
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 29
           }
         ]
       },
@@ -3837,7 +3750,7 @@
         "id": "1775914889",
         "label": "Ragea",
         "artist": "Amr Diab",
-        "rank": 29,
+        "rank": 30,
         "views": null,
         "posts": null,
         "releaseDate": "2016-04-25",
@@ -3848,17 +3761,17 @@
         "daysSinceRelease": 3894,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 33,
-        "rankDelta": 4,
+        "rankPrev": 29,
+        "rankDelta": -1,
         "rank7dAgo": 34,
-        "rankDelta7d": 5,
-        "velocity3d": 2.67,
-        "acceleration": 2.34,
+        "rankDelta7d": 4,
+        "velocity3d": 1.33,
+        "acceleration": -1.34,
         "peakRank": 29,
-        "daysSincePeak": 0,
+        "daysSincePeak": 1,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -3866,16 +3779,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "rising",
-        "verdict": "act-now",
+        "stage": "plateau",
+        "verdict": "monitor",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 32
-          },
           {
             "date": "2026-12-08",
             "rank": 33
@@ -3927,134 +3836,40 @@
           {
             "date": "2026-12-22",
             "rank": 29
-          }
-        ]
-      },
-      {
-        "key": "apple:6797577235",
-        "id": "6797577235",
-        "label": "Wala Ash Wala Kan",
-        "artist": "TUL8TE",
-        "rank": 30,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-08-06",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/wala-ash-wala-kan/6797576792?i=6797577235",
-        "artistUrl": "https://music.apple.com/eg/artist/tul8te/1637337830",
-        "daysSinceRelease": 139,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 28,
-        "rankDelta": -2,
-        "rank7dAgo": 25,
-        "rankDelta7d": -5,
-        "velocity3d": 0.67,
-        "acceleration": 0,
-        "peakRank": 15,
-        "daysSincePeak": 44,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 26
           },
           {
-            "date": "2026-12-08",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 25
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 29
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 25
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 27
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 30
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 32
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 30
           }
         ]
       },
       {
-        "key": "apple:6803690738",
-        "id": "6803690738",
-        "label": "MASLA7JIYA / مصلحجية",
-        "artist": "Saint Levant",
+        "key": "apple:1821737516",
+        "id": "1821737516",
+        "label": "Shagar El Lemoon",
+        "artist": "Mohamed Mounir",
         "rank": 31,
         "views": null,
         "posts": null,
-        "releaseDate": "2026-08-21",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/eb/ad/0debad8e-3cc9-e09c-ddfb-1de93e3f0ecc/823375385400_Cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/masla7jiya-%D9%85%D8%B5%D9%84%D8%AD%D8%AC%D9%8A%D8%A9/6803690367?i=6803690738",
-        "artistUrl": "https://music.apple.com/eg/artist/saint-levant/1592125003",
-        "daysSinceRelease": 124,
+        "releaseDate": "1981-01-01",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/a7/50/61a7500b-3372-9fe8-4f55-2584e4a31602/cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/shagar-el-lemoon/1821737042?i=1821737516",
+        "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
+        "daysSinceRelease": 16792,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-19",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 34,
-        "rankPrev": 32,
-        "rankDelta": 1,
-        "rank7dAgo": 27,
-        "rankDelta7d": -4,
-        "velocity3d": 0.67,
-        "acceleration": 1,
-        "peakRank": 26,
-        "daysSincePeak": 10,
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 1,
+        "rankPrev": null,
+        "rankDelta": null,
+        "rank7dAgo": null,
+        "rankDelta7d": null,
+        "velocity3d": 0,
+        "acceleration": null,
+        "peakRank": 31,
+        "daysSincePeak": 0,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4062,67 +3877,65 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
+        "stage": "emerging",
+        "verdict": "act-now",
+        "runwayDays": 15,
+        "isNew": true,
+        "alerts": [
+          "new-entry"
+        ],
         "sparkline": [
           {
-            "date": "2026-12-07",
-            "rank": 34
-          },
-          {
-            "date": "2026-12-08",
+            "date": "2026-12-23",
             "rank": 31
-          },
+          }
+        ]
+      },
+      {
+        "key": "apple:1104688949",
+        "id": "1104688949",
+        "label": "Shamandora",
+        "artist": "Mohamed Mounir",
+        "rank": 32,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2003-01-01",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/f0/eb/5a/f0eb5ae4-24da-7577-7029-c00406d6a970/6221117013200_resize.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/shamandora/1104688942?i=1104688949",
+        "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
+        "daysSinceRelease": 8757,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 1,
+        "rankPrev": null,
+        "rankDelta": null,
+        "rank7dAgo": null,
+        "rankDelta7d": null,
+        "velocity3d": 0,
+        "acceleration": null,
+        "peakRank": 32,
+        "daysSincePeak": 0,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "emerging",
+        "verdict": "act-now",
+        "runwayDays": 15,
+        "isNew": true,
+        "alerts": [
+          "new-entry"
+        ],
+        "sparkline": [
           {
-            "date": "2026-12-09",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 26
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 27
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 29
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 30
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 30
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 33
-          },
-          {
-            "date": "2026-12-20",
+            "date": "2026-12-23",
             "rank": 32
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 32
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 31
           }
         ]
       },
@@ -4131,7 +3944,7 @@
         "id": "1854075210",
         "label": "Ma3aya",
         "artist": "Bahaa Sultan",
-        "rank": 32,
+        "rank": 33,
         "views": null,
         "posts": null,
         "releaseDate": "2025-11-19",
@@ -4143,16 +3956,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-11-16",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 37,
-        "rankPrev": 31,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 38,
+        "rankPrev": 32,
         "rankDelta": -1,
         "rank7dAgo": 49,
-        "rankDelta7d": 17,
-        "velocity3d": -0.33,
-        "acceleration": -2,
+        "rankDelta7d": 16,
+        "velocity3d": -1.67,
+        "acceleration": -1.34,
         "peakRank": 28,
-        "daysSincePeak": 2,
+        "daysSincePeak": 3,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4197,36 +4010,182 @@
           {
             "date": "2026-12-22",
             "rank": 32
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 33
           }
         ]
       },
       {
-        "key": "apple:6799628008",
-        "id": "6799628008",
-        "label": "كوكب النسيان",
-        "artist": "Hamo El Morshedy",
-        "rank": 33,
+        "key": "apple:557566902",
+        "id": "557566902",
+        "label": "Lamma El Nasim",
+        "artist": "Mohamed Mounir",
+        "rank": 34,
         "views": null,
         "posts": null,
-        "releaseDate": "2026-08-08",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/6d/d0/956dd0cb-9ec9-b311-85d7-7e7623270bec/6221216995742_Artwork.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D9%83%D9%88%D9%83%D8%A8-%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86/6799628007?i=6799628008",
-        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
-        "daysSinceRelease": 137,
+        "releaseDate": "2001-05-04",
+        "genre": "Pop",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/18/15/8b181516-d1ab-2737-c594-b12c068730f9/2001_Mohammed_Mounir_-_Ana_2alby_Masaken_Sha3beya.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/lamma-el-nasim/557566897?i=557566902",
+        "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
+        "daysSinceRelease": 9364,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 30,
-        "rankDelta": -3,
-        "rank7dAgo": 30,
-        "rankDelta7d": -3,
-        "velocity3d": -2,
-        "acceleration": -1.33,
-        "peakRank": 14,
-        "daysSincePeak": 39,
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 1,
+        "rankPrev": null,
+        "rankDelta": null,
+        "rank7dAgo": null,
+        "rankDelta7d": null,
+        "velocity3d": 0,
+        "acceleration": null,
+        "peakRank": 34,
+        "daysSincePeak": 0,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "emerging",
+        "verdict": "act-now",
+        "runwayDays": 15,
+        "isNew": true,
+        "alerts": [
+          "new-entry"
+        ],
+        "sparkline": [
+          {
+            "date": "2026-12-23",
+            "rank": 34
+          }
+        ]
+      },
+      {
+        "key": "apple:6843804412",
+        "id": "6843804412",
+        "label": "AMARA (Live)",
+        "artist": "Lege-Cy",
+        "rank": 35,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-12-06",
+        "genre": "Hip-Hop/Rap",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/11/a3/cc11a3f8-5a24-c29c-6846-942cbd6e09fc/6221217079779_Artwork.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/amara-live/6843804387?i=6843804412",
+        "artistUrl": "https://music.apple.com/eg/artist/lege-cy/1476427706",
+        "daysSinceRelease": 17,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-12-09",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 15,
+        "rankPrev": 25,
+        "rankDelta": -10,
+        "rank7dAgo": 20,
+        "rankDelta7d": -15,
+        "velocity3d": -3.33,
+        "acceleration": -3,
+        "peakRank": 16,
+        "daysSincePeak": 11,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "declining",
+        "verdict": "too-late",
+        "runwayDays": 1,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-09",
+            "rank": 21
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 19
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 16
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 17
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 20
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 19
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 20
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 22
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 24
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 25
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 25
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 35
+          }
+        ]
+      },
+      {
+        "key": "apple:6835959539",
+        "id": "6835959539",
+        "label": "يا حبيبنا | ريدبُل مزيكا صالونات",
+        "artist": "Red Bull Sika, Hakim, Houda & Ahmed Tarek Yehia",
+        "rank": 36,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-08-20",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/ee/7f/e9ee7f37-487b-6d8b-f88f-fc2cecf22431/759009835259.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D9%8A%D8%A7-%D8%AD%D8%A8%D9%8A%D8%A8%D9%86%D8%A7-%D8%B1%D9%8A%D8%AF%D8%A8-%D9%84-%D9%85%D8%B2%D9%8A%D9%83%D8%A7-%D8%B5%D8%A7%D9%84%D9%88%D9%86%D8%A7%D8%AA/6835959538?i=6835959539",
+        "artistUrl": "https://music.apple.com/eg/artist/red-bull-sika/1852788092",
+        "daysSinceRelease": 125,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-27",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 27,
+        "rankPrev": 28,
+        "rankDelta": -8,
+        "rank7dAgo": 28,
+        "rankDelta7d": -8,
+        "velocity3d": -5,
+        "acceleration": -2,
+        "peakRank": 18,
+        "daysSincePeak": 18,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4241,60 +4200,158 @@
         "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-07",
-            "rank": 21
-          },
-          {
             "date": "2026-12-08",
-            "rank": 28
+            "rank": 23
           },
           {
             "date": "2026-12-09",
-            "rank": 29
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 30
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 30
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 28
-          },
-          {
-            "date": "2026-12-19",
             "rank": 27
           },
           {
-            "date": "2026-12-20",
+            "date": "2026-12-10",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 20
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 23
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-16",
             "rank": 29
           },
           {
+            "date": "2026-12-17",
+            "rank": 32
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 19
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 21
+          },
+          {
             "date": "2026-12-21",
-            "rank": 30
+            "rank": 23
           },
           {
             "date": "2026-12-22",
-            "rank": 33
+            "rank": 28
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 36
+          }
+        ]
+      },
+      {
+        "key": "apple:880940097",
+        "id": "880940097",
+        "label": "Tamly Maak",
+        "artist": "Amr Diab",
+        "rank": 37,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2000-01-01",
+        "genre": "Pop, Dance, Rock",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/31/4d/d4/314dd42d-3246-e7a3-107a-3d521fa9a7e2/dj.iiicnpub.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/tamly-maak/880940009?i=880940097",
+        "artistUrl": "https://music.apple.com/eg/artist/amr-diab/15869915",
+        "daysSinceRelease": 9853,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 42,
+        "rankDelta": 5,
+        "rank7dAgo": 36,
+        "rankDelta7d": -1,
+        "velocity3d": 1.33,
+        "acceleration": 1.66,
+        "peakRank": 32,
+        "daysSincePeak": 31,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "plateau",
+        "verdict": "monitor",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 42
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 41
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 43
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 39
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 39
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 41
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 41
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 42
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 37
           }
         ]
       },
@@ -4303,7 +4360,7 @@
         "id": "6771043152",
         "label": "Nano",
         "artist": "TUL8TE & Saint Levant",
-        "rank": 34,
+        "rank": 38,
         "views": null,
         "posts": null,
         "releaseDate": "2026-06-01",
@@ -4314,17 +4371,17 @@
         "daysSinceRelease": 205,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 37,
-        "rankDelta": 3,
+        "rankPrev": 34,
+        "rankDelta": -4,
         "rank7dAgo": 32,
-        "rankDelta7d": -2,
-        "velocity3d": -2,
-        "acceleration": -0.67,
+        "rankDelta7d": -6,
+        "velocity3d": -1.67,
+        "acceleration": 0.33,
         "peakRank": 22,
-        "daysSincePeak": 31,
+        "daysSincePeak": 32,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4332,16 +4389,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "declining",
-        "verdict": "too-late",
+        "stage": "plateau",
+        "verdict": "monitor",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 30
-          },
           {
             "date": "2026-12-08",
             "rank": 29
@@ -4393,36 +4446,236 @@
           {
             "date": "2026-12-22",
             "rank": 34
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 38
           }
         ]
       },
       {
-        "key": "apple:1828448343",
-        "id": "1828448343",
-        "label": "Heseeny",
-        "artist": "TUL8TE",
-        "rank": 35,
+        "key": "apple:6803690738",
+        "id": "6803690738",
+        "label": "MASLA7JIYA / مصلحجية",
+        "artist": "Saint Levant",
+        "rank": 39,
         "views": null,
         "posts": null,
-        "releaseDate": "2025-07-31",
-        "genre": "Latin",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/fd/a2/4bfda2f7-d1ca-f702-7be3-8e46b514005c/cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/heseeny/1828447926?i=1828448343",
-        "artistUrl": "https://music.apple.com/eg/artist/tul8te/1637337830",
-        "daysSinceRelease": 510,
+        "releaseDate": "2026-08-21",
+        "genre": "Pop",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/eb/ad/0debad8e-3cc9-e09c-ddfb-1de93e3f0ecc/823375385400_Cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/masla7jiya-%D9%85%D8%B5%D9%84%D8%AD%D8%AC%D9%8A%D8%A9/6803690367?i=6803690738",
+        "artistUrl": "https://music.apple.com/eg/artist/saint-levant/1592125003",
+        "daysSinceRelease": 124,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-19",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 35,
+        "rankPrev": 31,
+        "rankDelta": -8,
+        "rank7dAgo": 29,
+        "rankDelta7d": -10,
+        "velocity3d": -2.33,
+        "acceleration": -3,
+        "peakRank": 26,
+        "daysSincePeak": 11,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "declining",
+        "verdict": "too-late",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 26
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 29
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 33
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 32
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 32
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 39
+          }
+        ]
+      },
+      {
+        "key": "apple:6799628008",
+        "id": "6799628008",
+        "label": "كوكب النسيان",
+        "artist": "Hamo El Morshedy",
+        "rank": 40,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-08-08",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/6d/d0/956dd0cb-9ec9-b311-85d7-7e7623270bec/6221216995742_Artwork.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D9%83%D9%88%D9%83%D8%A8-%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86/6799628007?i=6799628008",
+        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
+        "daysSinceRelease": 137,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 34,
-        "rankDelta": -1,
-        "rank7dAgo": 37,
-        "rankDelta7d": 2,
-        "velocity3d": 0,
-        "acceleration": -2.67,
-        "peakRank": 25,
-        "daysSincePeak": 26,
+        "rankPrev": 33,
+        "rankDelta": -7,
+        "rank7dAgo": 31,
+        "rankDelta7d": -9,
+        "velocity3d": -3.67,
+        "acceleration": -1.67,
+        "peakRank": 14,
+        "daysSincePeak": 40,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "declining",
+        "verdict": "too-late",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 29
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 28
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 29
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 33
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 40
+          }
+        ]
+      },
+      {
+        "key": "apple:6813445326",
+        "id": "6813445326",
+        "label": "HASESS BIK",
+        "artist": "Zaid Khaled & Nasser",
+        "rank": 41,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-09-21",
+        "genre": "Pop",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/c8/b1/0ac8b1a4-a758-66bd-5d81-814d257c8313/26UM1IM20600.rgb.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/hasess-bik/6813444889?i=6813445326",
+        "artistUrl": "https://music.apple.com/eg/artist/zaid-khaled/1516522688",
+        "daysSinceRelease": 93,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 36,
+        "rankDelta": -5,
+        "rank7dAgo": 33,
+        "rankDelta7d": -8,
+        "velocity3d": -1.67,
+        "acceleration": -1.67,
+        "peakRank": 8,
+        "daysSincePeak": 43,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4437,9 +4690,299 @@
         "alerts": [],
         "sparkline": [
           {
-            "date": "2026-12-07",
+            "date": "2026-12-08",
+            "rank": 27
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 30
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 31
+          },
+          {
+            "date": "2026-12-13",
             "rank": 33
           },
+          {
+            "date": "2026-12-15",
+            "rank": 33
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 32
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 33
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 35
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 41
+          }
+        ]
+      },
+      {
+        "key": "apple:1851322099",
+        "id": "1851322099",
+        "label": "البخت",
+        "artist": "Wegz",
+        "rank": 42,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2022-02-26",
+        "genre": "",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/07/3b/e2073b69-e9a9-0377-2a37-8eabccbc8ef5/6221216329950.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D8%A7%D9%84%D8%A8%D8%AE%D8%AA/1851322097?i=1851322099",
+        "artistUrl": "https://music.apple.com/eg/artist/wegz/1451910317",
+        "daysSinceRelease": 1761,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 44,
+        "rankDelta": 2,
+        "rank7dAgo": 43,
+        "rankDelta7d": 1,
+        "velocity3d": 0.67,
+        "acceleration": -1,
+        "peakRank": 32,
+        "daysSincePeak": 45,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "plateau",
+        "verdict": "monitor",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 44
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 46
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 44
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 44
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 43
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 41
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 38
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 46
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 49
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 44
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 42
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 44
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 42
+          }
+        ]
+      },
+      {
+        "key": "apple:6780180026",
+        "id": "6780180026",
+        "label": "لو تعرف",
+        "artist": "Ramy Sabry",
+        "rank": 43,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2026-06-16",
+        "genre": "Pop",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/79/b4/9879b499-a6b8-2ae4-4b7a-f4486b30199b/197048057292_cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/%D9%84%D9%88-%D8%AA%D8%B9%D8%B1%D9%81/6780179668?i=6780180026",
+        "artistUrl": "https://music.apple.com/eg/artist/ramy-sabry/303753612",
+        "daysSinceRelease": 190,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 45,
+        "rankDelta": 2,
+        "rank7dAgo": 39,
+        "rankDelta7d": -4,
+        "velocity3d": 0,
+        "acceleration": 0.67,
+        "peakRank": 27,
+        "daysSincePeak": 28,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "plateau",
+        "verdict": "monitor",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 35
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 37
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 38
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 40
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 38
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 39
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 36
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 35
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 38
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 43
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 43
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 38
+          },
+          {
+            "date": "2026-12-22",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 43
+          }
+        ]
+      },
+      {
+        "key": "apple:1828448343",
+        "id": "1828448343",
+        "label": "Heseeny",
+        "artist": "TUL8TE",
+        "rank": 44,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2025-07-31",
+        "genre": "Latin",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/fd/a2/4bfda2f7-d1ca-f702-7be3-8e46b514005c/cover.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/heseeny/1828447926?i=1828448343",
+        "artistUrl": "https://music.apple.com/eg/artist/tul8te/1637337830",
+        "daysSinceRelease": 510,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 35,
+        "rankDelta": -9,
+        "rank7dAgo": 37,
+        "rankDelta7d": -7,
+        "velocity3d": -3,
+        "acceleration": -3,
+        "peakRank": 25,
+        "daysSincePeak": 27,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "declining",
+        "verdict": "too-late",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
           {
             "date": "2026-12-08",
             "rank": 32
@@ -4491,104 +5034,10 @@
           {
             "date": "2026-12-22",
             "rank": 35
-          }
-        ]
-      },
-      {
-        "key": "apple:6813445326",
-        "id": "6813445326",
-        "label": "HASESS BIK",
-        "artist": "Zaid Khaled & Nasser",
-        "rank": 36,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-09-21",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/c8/b1/0ac8b1a4-a758-66bd-5d81-814d257c8313/26UM1IM20600.rgb.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/hasess-bik/6813444889?i=6813445326",
-        "artistUrl": "https://music.apple.com/eg/artist/zaid-khaled/1516522688",
-        "daysSinceRelease": 93,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 36,
-        "rankDelta": 0,
-        "rank7dAgo": 33,
-        "rankDelta7d": -3,
-        "velocity3d": 0,
-        "acceleration": 0.33,
-        "peakRank": 8,
-        "daysSincePeak": 42,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 27
           },
           {
-            "date": "2026-12-08",
-            "rank": 27
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 30
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 31
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 33
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 33
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 32
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 33
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 35
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 36
+            "date": "2026-12-23",
+            "rank": 44
           }
         ]
       },
@@ -4597,7 +5046,7 @@
         "id": "1789324587",
         "label": "تروح لمين (من فيلم البحث عن منفذ لخروج السيد رامبو)",
         "artist": "Lege-Cy",
-        "rank": 37,
+        "rank": 45,
         "views": null,
         "posts": null,
         "releaseDate": "2025-01-09",
@@ -4609,16 +5058,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-12-02",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 21,
-        "rankPrev": 35,
-        "rankDelta": -2,
-        "rank7dAgo": 39,
-        "rankDelta7d": 2,
-        "velocity3d": 2.33,
-        "acceleration": -0.67,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 22,
+        "rankPrev": 37,
+        "rankDelta": -8,
+        "rank7dAgo": 38,
+        "rankDelta7d": -7,
+        "velocity3d": -2.33,
+        "acceleration": -4.66,
         "peakRank": 29,
-        "daysSincePeak": 15,
+        "daysSincePeak": 16,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4628,18 +5077,14 @@
         "verticals": [
           "entertainment"
         ],
-        "stage": "rising",
-        "verdict": "act-now",
+        "stage": "declining",
+        "verdict": "too-late",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [
           "vertical-fit:entertainment"
         ],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 29
-          },
           {
             "date": "2026-12-08",
             "rank": 30
@@ -4691,54 +5136,10 @@
           {
             "date": "2026-12-22",
             "rank": 37
-          }
-        ]
-      },
-      {
-        "key": "apple:1821737515",
-        "id": "1821737515",
-        "label": "Shababeek",
-        "artist": "Mohamed Mounir",
-        "rank": 38,
-        "views": null,
-        "posts": null,
-        "releaseDate": "1981-01-01",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/a7/50/61a7500b-3372-9fe8-4f55-2584e4a31602/cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/shababeek/1821737042?i=1821737515",
-        "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
-        "daysSinceRelease": 16792,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 1,
-        "rankPrev": null,
-        "rankDelta": null,
-        "rank7dAgo": null,
-        "rankDelta7d": null,
-        "velocity3d": 0,
-        "acceleration": null,
-        "peakRank": 38,
-        "daysSincePeak": 0,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "emerging",
-        "verdict": "act-now",
-        "runwayDays": 15,
-        "isNew": true,
-        "alerts": [
-          "new-entry"
-        ],
-        "sparkline": [
+          },
           {
-            "date": "2026-12-22",
-            "rank": 38
+            "date": "2026-12-23",
+            "rank": 45
           }
         ]
       },
@@ -4747,7 +5148,7 @@
         "id": "1775936888",
         "label": "Awel Kol Haga",
         "artist": "Amr Diab",
-        "rank": 39,
+        "rank": 46,
         "views": null,
         "posts": null,
         "releaseDate": "2017-08-13",
@@ -4758,17 +5159,17 @@
         "daysSinceRelease": 3419,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
         "rankPrev": 39,
-        "rankDelta": 0,
+        "rankDelta": -7,
         "rank7dAgo": 49,
-        "rankDelta7d": 10,
-        "velocity3d": 2.67,
-        "acceleration": -0.66,
+        "rankDelta7d": 3,
+        "velocity3d": 0.33,
+        "acceleration": -2.34,
         "peakRank": 36,
-        "daysSincePeak": 28,
+        "daysSincePeak": 29,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4776,16 +5177,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "rising",
-        "verdict": "act-now",
+        "stage": "plateau",
+        "verdict": "monitor",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-04",
-            "rank": 44
-          },
           {
             "date": "2026-12-05",
             "rank": 40
@@ -4837,6 +5234,10 @@
           {
             "date": "2026-12-22",
             "rank": 39
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 46
           }
         ]
       },
@@ -4845,7 +5246,7 @@
         "id": "6845743901",
         "label": "كارهك ولكن",
         "artist": "Nasser",
-        "rank": 40,
+        "rank": 47,
         "views": null,
         "posts": null,
         "releaseDate": "2026-12-16",
@@ -4857,16 +5258,16 @@
         "source": "apple-music-eg",
         "commercialSafe": null,
         "firstSeen": "2026-12-18",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 5,
-        "rankPrev": 29,
-        "rankDelta": -11,
+        "lastSeen": "2026-12-23",
+        "daysTracked": 6,
+        "rankPrev": 40,
+        "rankDelta": -7,
         "rank7dAgo": 43,
-        "rankDelta7d": 3,
-        "velocity3d": -3.67,
-        "acceleration": -8.34,
+        "rankDelta7d": -4,
+        "velocity3d": -5.67,
+        "acceleration": -2,
         "peakRank": 29,
-        "daysSincePeak": 1,
+        "daysSincePeak": 2,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4899,6 +5300,10 @@
           {
             "date": "2026-12-22",
             "rank": 40
+          },
+          {
+            "date": "2026-12-23",
+            "rank": 47
           }
         ]
       },
@@ -4907,7 +5312,7 @@
         "id": "1894623298",
         "label": "M3a Nafsi",
         "artist": "Ramy Sabry",
-        "rank": 41,
+        "rank": 48,
         "views": null,
         "posts": null,
         "releaseDate": "2022-02-20",
@@ -4918,17 +5323,17 @@
         "daysSinceRelease": 1767,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
         "daysTracked": 47,
-        "rankPrev": 40,
-        "rankDelta": -1,
+        "rankPrev": 41,
+        "rankDelta": -7,
         "rank7dAgo": 35,
-        "rankDelta7d": -6,
-        "velocity3d": 0.33,
-        "acceleration": 0,
+        "rankDelta7d": -13,
+        "velocity3d": -2,
+        "acceleration": -2.33,
         "peakRank": 22,
-        "daysSincePeak": 44,
+        "daysSincePeak": 45,
         "viewsDelta": null,
         "viewsGrowthPct": null,
         "postsDelta": null,
@@ -4936,16 +5341,12 @@
         "saturation": null,
         "relevance": 0,
         "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
+        "stage": "declining",
+        "verdict": "too-late",
         "runwayDays": 0,
         "isNew": false,
         "alerts": [],
         "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 31
-          },
           {
             "date": "2026-12-08",
             "rank": 34
@@ -4997,811 +5398,31 @@
           {
             "date": "2026-12-22",
             "rank": 41
-          }
-        ]
-      },
-      {
-        "key": "apple:880940097",
-        "id": "880940097",
-        "label": "Tamly Maak",
-        "artist": "Amr Diab",
-        "rank": 42,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2000-01-01",
-        "genre": "Pop, Dance, Rock",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/31/4d/d4/314dd42d-3246-e7a3-107a-3d521fa9a7e2/dj.iiicnpub.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/tamly-maak/880940009?i=880940097",
-        "artistUrl": "https://music.apple.com/eg/artist/amr-diab/15869915",
-        "daysSinceRelease": 9853,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 45,
-        "rankDelta": 3,
-        "rank7dAgo": 36,
-        "rankDelta7d": -6,
-        "velocity3d": -0.33,
-        "acceleration": 1.67,
-        "peakRank": 32,
-        "daysSincePeak": 30,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 42
-          }
-        ]
-      },
-      {
-        "key": "apple:534190622",
-        "id": "534190622",
-        "label": "Teadar Tetkalem",
-        "artist": "Amr Diab",
-        "rank": 43,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2005-05-22",
-        "genre": "Rock, Dance",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music32/v4/c3/62/ba/c362bacb-8556-d411-172f-7803bb6a5f6b/mzm.bzmpdxsk.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/teadar-tetkalem/534190615?i=534190622",
-        "artistUrl": "https://music.apple.com/eg/artist/amr-diab/15869915",
-        "daysSinceRelease": 7885,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 44,
-        "rankDelta": 1,
-        "rank7dAgo": 46,
-        "rankDelta7d": 3,
-        "velocity3d": 0.67,
-        "acceleration": 0.34,
-        "peakRank": 34,
-        "daysSincePeak": 46,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 46
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 47
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 46
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 43
-          }
-        ]
-      },
-      {
-        "key": "apple:1851322099",
-        "id": "1851322099",
-        "label": "البخت",
-        "artist": "Wegz",
-        "rank": 44,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2022-02-26",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/07/3b/e2073b69-e9a9-0377-2a37-8eabccbc8ef5/6221216329950.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D8%A7%D9%84%D8%A8%D8%AE%D8%AA/1851322097?i=1851322099",
-        "artistUrl": "https://music.apple.com/eg/artist/wegz/1451910317",
-        "daysSinceRelease": 1761,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 42,
-        "rankDelta": -2,
-        "rank7dAgo": 44,
-        "rankDelta7d": 0,
-        "velocity3d": 1.67,
-        "acceleration": 0.34,
-        "peakRank": 28,
-        "daysSincePeak": 46,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 46
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 46
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 49
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 44
-          }
-        ]
-      },
-      {
-        "key": "apple:6780180026",
-        "id": "6780180026",
-        "label": "لو تعرف",
-        "artist": "Ramy Sabry",
-        "rank": 45,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-06-16",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/79/b4/9879b499-a6b8-2ae4-4b7a-f4486b30199b/197048057292_cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D9%84%D9%88-%D8%AA%D8%B9%D8%B1%D9%81/6780179668?i=6780180026",
-        "artistUrl": "https://music.apple.com/eg/artist/ramy-sabry/303753612",
-        "daysSinceRelease": 190,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 38,
-        "rankDelta": -7,
-        "rank7dAgo": 38,
-        "rankDelta7d": -7,
-        "velocity3d": -0.67,
-        "acceleration": -0.67,
-        "peakRank": 27,
-        "daysSincePeak": 27,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 35
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 35
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 36
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 35
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 45
-          }
-        ]
-      },
-      {
-        "key": "apple:1894622543",
-        "id": "1894622543",
-        "label": "يمكن خير",
-        "artist": "Ramy Sabry",
-        "rank": 46,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2022-12-25",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/36/9d/46369d6a-d659-9b9b-580b-4457f117ef5f/197048017562_cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D9%8A%D9%85%D9%83%D9%86-%D8%AE%D9%8A%D8%B1/1894622529?i=1894622543",
-        "artistUrl": "https://music.apple.com/eg/artist/ramy-sabry/303753612",
-        "daysSinceRelease": 1459,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-11",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 42,
-        "rankPrev": 46,
-        "rankDelta": 0,
-        "rank7dAgo": 48,
-        "rankDelta7d": 2,
-        "velocity3d": -1.2,
-        "acceleration": 0.6,
-        "peakRank": 37,
-        "daysSincePeak": 6,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-11-11",
-            "rank": 47
-          },
-          {
-            "date": "2026-11-26",
-            "rank": 47
-          },
-          {
-            "date": "2026-12-02",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-03",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-04",
-            "rank": 45
-          },
-          {
-            "date": "2026-12-05",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-06",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 48
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 47
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 46
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 46
-          }
-        ]
-      },
-      {
-        "key": "apple:6778083559",
-        "id": "6778083559",
-        "label": "صباحك بيور",
-        "artist": "Hamo El Morshedy",
-        "rank": 47,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2026-05-29",
-        "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/4c/91/8c4c9102-3277-8c95-16c3-505572ee35d9/cover.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D8%B5%D8%A8%D8%A7%D8%AD%D9%83-%D8%A8%D9%8A%D9%88%D8%B1/6778083132?i=6778083559",
-        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
-        "daysSinceRelease": 208,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 41,
-        "rankDelta": -6,
-        "rank7dAgo": 42,
-        "rankDelta7d": -5,
-        "velocity3d": -2.67,
-        "acceleration": -2.34,
-        "peakRank": 21,
-        "daysSincePeak": 46,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "declining",
-        "verdict": "too-late",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 47
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 33
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 42
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 39
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 47
-          }
-        ]
-      },
-      {
-        "key": "apple:1792566420",
-        "id": "1792566420",
-        "label": "Ayami Bik (Wana a'dar)",
-        "artist": "Elissa",
-        "rank": 48,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2007-12-18",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/89/5a/12895a62-376f-b559-a5a6-81f6300decfd/6281130204504.png/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/ayami-bik-wana-adar/1792566418?i=1792566420",
-        "artistUrl": "https://music.apple.com/eg/artist/elissa/28117976",
-        "daysSinceRelease": 6945,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 49,
-        "rankDelta": 1,
-        "rank7dAgo": 50,
-        "rankDelta7d": 2,
-        "velocity3d": 0.17,
-        "acceleration": 0.17,
-        "peakRank": 41,
-        "daysSincePeak": 14,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "plateau",
-        "verdict": "monitor",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-04",
-            "rank": 50
-          },
-          {
-            "date": "2026-12-05",
-            "rank": 47
-          },
-          {
-            "date": "2026-12-06",
-            "rank": 48
-          },
-          {
-            "date": "2026-12-07",
-            "rank": 48
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 41
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 48
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 50
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 50
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 49
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 49
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 50
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 49
           },
           {
-            "date": "2026-12-22",
+            "date": "2026-12-23",
             "rank": 48
           }
         ]
       },
       {
-        "key": "apple:6771734686",
-        "id": "6771734686",
-        "label": "الولا حمو جه",
-        "artist": "Hamo El Morshedy",
+        "key": "apple:1104688944",
+        "id": "1104688944",
+        "label": "Eqrar",
+        "artist": "Mohamed Mounir",
         "rank": 49,
         "views": null,
         "posts": null,
-        "releaseDate": "2026-05-19",
+        "releaseDate": "2003-01-01",
         "genre": "",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/14/e3/2214e37b-dad6-707e-9495-aae762338d19/6221216940070_Artwork.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/%D8%A7%D9%84%D9%88%D9%84%D8%A7-%D8%AD%D9%85%D9%88-%D8%AC%D9%87/6771734683?i=6771734686",
-        "artistUrl": "https://music.apple.com/eg/artist/hamo-el-morshedy/1572784672",
-        "daysSinceRelease": 218,
-        "source": "apple-music-eg",
-        "commercialSafe": null,
-        "firstSeen": "2026-11-06",
-        "lastSeen": "2026-12-22",
-        "daysTracked": 47,
-        "rankPrev": 43,
-        "rankDelta": -6,
-        "rank7dAgo": 40,
-        "rankDelta7d": -9,
-        "velocity3d": -5,
-        "acceleration": -3,
-        "peakRank": 18,
-        "daysSincePeak": 46,
-        "viewsDelta": null,
-        "viewsGrowthPct": null,
-        "postsDelta": null,
-        "postsGrowthPct": null,
-        "saturation": null,
-        "relevance": 0,
-        "verticals": [],
-        "stage": "declining",
-        "verdict": "too-late",
-        "runwayDays": 0,
-        "isNew": false,
-        "alerts": [],
-        "sparkline": [
-          {
-            "date": "2026-12-07",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-08",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-09",
-            "rank": 38
-          },
-          {
-            "date": "2026-12-10",
-            "rank": 35
-          },
-          {
-            "date": "2026-12-12",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-13",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-15",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-16",
-            "rank": 40
-          },
-          {
-            "date": "2026-12-17",
-            "rank": 44
-          },
-          {
-            "date": "2026-12-18",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-19",
-            "rank": 34
-          },
-          {
-            "date": "2026-12-20",
-            "rank": 37
-          },
-          {
-            "date": "2026-12-21",
-            "rank": 43
-          },
-          {
-            "date": "2026-12-22",
-            "rank": 49
-          }
-        ]
-      },
-      {
-        "key": "apple:557566899",
-        "id": "557566899",
-        "label": "Beteb3ediny",
-        "artist": "Mohamed Mounir",
-        "rank": 50,
-        "views": null,
-        "posts": null,
-        "releaseDate": "2000-01-09",
-        "genre": "Pop",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/18/15/8b181516-d1ab-2737-c594-b12c068730f9/2001_Mohammed_Mounir_-_Ana_2alby_Masaken_Sha3beya.jpg/100x100bb.jpg",
-        "url": "https://music.apple.com/eg/album/beteb3ediny/557566897?i=557566899",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/f0/eb/5a/f0eb5ae4-24da-7577-7029-c00406d6a970/6221117013200_resize.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/eqrar/1104688942?i=1104688944",
         "artistUrl": "https://music.apple.com/eg/artist/mohamed-mounir/44222902",
-        "daysSinceRelease": 9845,
+        "daysSinceRelease": 8757,
         "source": "apple-music-eg",
         "commercialSafe": null,
-        "firstSeen": "2026-12-22",
-        "lastSeen": "2026-12-22",
+        "firstSeen": "2026-12-23",
+        "lastSeen": "2026-12-23",
         "daysTracked": 1,
         "rankPrev": null,
         "rankDelta": null,
@@ -5809,7 +5430,7 @@
         "rankDelta7d": null,
         "velocity3d": 0,
         "acceleration": null,
-        "peakRank": 50,
+        "peakRank": 49,
         "daysSincePeak": 0,
         "viewsDelta": null,
         "viewsGrowthPct": null,
@@ -5827,7 +5448,105 @@
         ],
         "sparkline": [
           {
+            "date": "2026-12-23",
+            "rank": 49
+          }
+        ]
+      },
+      {
+        "key": "apple:534190622",
+        "id": "534190622",
+        "label": "Teadar Tetkalem",
+        "artist": "Amr Diab",
+        "rank": 50,
+        "views": null,
+        "posts": null,
+        "releaseDate": "2005-05-22",
+        "genre": "Rock, Dance",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music32/v4/c3/62/ba/c362bacb-8556-d411-172f-7803bb6a5f6b/mzm.bzmpdxsk.jpg/100x100bb.jpg",
+        "url": "https://music.apple.com/eg/album/teadar-tetkalem/534190615?i=534190622",
+        "artistUrl": "https://music.apple.com/eg/artist/amr-diab/15869915",
+        "daysSinceRelease": 7885,
+        "source": "apple-music-eg",
+        "commercialSafe": null,
+        "firstSeen": "2026-11-07",
+        "lastSeen": "2026-12-23",
+        "daysTracked": 47,
+        "rankPrev": 43,
+        "rankDelta": -7,
+        "rank7dAgo": 44,
+        "rankDelta7d": -6,
+        "velocity3d": -3.33,
+        "acceleration": -4,
+        "peakRank": 36,
+        "daysSincePeak": 31,
+        "viewsDelta": null,
+        "viewsGrowthPct": null,
+        "postsDelta": null,
+        "postsGrowthPct": null,
+        "saturation": null,
+        "relevance": 0,
+        "verticals": [],
+        "stage": "declining",
+        "verdict": "too-late",
+        "runwayDays": 0,
+        "isNew": false,
+        "alerts": [],
+        "sparkline": [
+          {
+            "date": "2026-12-08",
+            "rank": 39
+          },
+          {
+            "date": "2026-12-09",
+            "rank": 46
+          },
+          {
+            "date": "2026-12-10",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-12",
+            "rank": 47
+          },
+          {
+            "date": "2026-12-13",
+            "rank": 46
+          },
+          {
+            "date": "2026-12-15",
+            "rank": 44
+          },
+          {
+            "date": "2026-12-16",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-17",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-18",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-19",
+            "rank": 45
+          },
+          {
+            "date": "2026-12-20",
+            "rank": 40
+          },
+          {
+            "date": "2026-12-21",
+            "rank": 44
+          },
+          {
             "date": "2026-12-22",
+            "rank": 43
+          },
+          {
+            "date": "2026-12-23",
             "rank": 50
           }
         ]
@@ -5843,13 +5562,13 @@
     {
       "key": "igacct:competitor handles",
       "label": "@competitor handles",
-      "error": "HTTP 400 from graph.facebook.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AtcqGWnW4EOW9135KzUfHqY\"}}",
+      "error": "HTTP 400 from graph.facebook.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AEnpUmSWaV8TgPmAHxMS5Xw\"}}",
       "source": "instagram-business-discovery"
     },
     {
       "key": "igacct:comma-separated",
       "label": "@comma-separated",
-      "error": "HTTP 400 from graph.facebook.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AtKaNlIwbO2nXwPWMbQWcU1\"}}",
+      "error": "HTTP 400 from graph.facebook.com: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AGSaBQK3pdbwsW01zgK4yMh\"}}",
       "source": "instagram-business-discovery"
     }
   ],
